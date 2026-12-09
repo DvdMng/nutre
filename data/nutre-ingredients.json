@@ -1,0 +1,1431 @@
+[
+  {
+    "id": "zucchine",
+    "name": "Zucchine",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0028,
+    "pack": 500,
+    "color": "#7FA05A",
+    "shelf": 6,
+    "aliases": [
+      "zucchina",
+      "zucchini"
+    ]
+  },
+  {
+    "id": "pomodori",
+    "name": "Pomodori",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0032,
+    "pack": 500,
+    "color": "#D9432F",
+    "shelf": 6,
+    "aliases": [
+      "pomodoro"
+    ]
+  },
+  {
+    "id": "pomodorini",
+    "name": "Pomodorini",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0055,
+    "pack": 250,
+    "color": "#E0412B",
+    "shelf": 6,
+    "aliases": [
+      "ciliegini",
+      "datterini"
+    ]
+  },
+  {
+    "id": "passata",
+    "name": "Passata di pomodoro",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.0024,
+    "pack": 700,
+    "color": "#B8321F",
+    "shelf": 365,
+    "aliases": [
+      "passata",
+      "salsa di pomodoro"
+    ]
+  },
+  {
+    "id": "cipolla",
+    "name": "Cipolla",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0018,
+    "pack": 1000,
+    "color": "#E9D7B0",
+    "shelf": 30,
+    "aliases": [
+      "cipolle"
+    ]
+  },
+  {
+    "id": "cipolla_rossa",
+    "name": "Cipolla rossa",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0026,
+    "pack": 500,
+    "color": "#8E3F5C",
+    "shelf": 30
+  },
+  {
+    "id": "aglio",
+    "name": "Aglio",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.012,
+    "pack": 100,
+    "color": "#EFE6D2",
+    "shelf": 60,
+    "staple": true
+  },
+  {
+    "id": "carote",
+    "name": "Carote",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0016,
+    "pack": 1000,
+    "color": "#E58A2E",
+    "shelf": 21,
+    "aliases": [
+      "carota"
+    ]
+  },
+  {
+    "id": "sedano",
+    "name": "Sedano",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0022,
+    "pack": 500,
+    "color": "#9DBE73",
+    "shelf": 12,
+    "allergens": [
+      "sedano"
+    ]
+  },
+  {
+    "id": "patate",
+    "name": "Patate",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0015,
+    "pack": 1500,
+    "color": "#D8B977",
+    "shelf": 30,
+    "aliases": [
+      "patata"
+    ]
+  },
+  {
+    "id": "patate_dolci",
+    "name": "Patate dolci",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0039,
+    "pack": 750,
+    "color": "#D9773A",
+    "shelf": 21,
+    "aliases": [
+      "patata dolce",
+      "batata"
+    ]
+  },
+  {
+    "id": "spinaci",
+    "name": "Spinaci freschi",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0068,
+    "pack": 250,
+    "color": "#3F6F3A",
+    "shelf": 4,
+    "aliases": [
+      "spinaci"
+    ]
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0034,
+    "pack": 500,
+    "color": "#4C7A3D",
+    "shelf": 6,
+    "aliases": [
+      "broccolo"
+    ]
+  },
+  {
+    "id": "cavolfiore",
+    "name": "Cavolfiore",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0024,
+    "pack": 800,
+    "color": "#EDE5CF",
+    "shelf": 7
+  },
+  {
+    "id": "peperoni",
+    "name": "Peperoni",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0035,
+    "pack": 500,
+    "color": "#E1A02A",
+    "shelf": 8,
+    "aliases": [
+      "peperone"
+    ]
+  },
+  {
+    "id": "melanzane",
+    "name": "Melanzane",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0029,
+    "pack": 500,
+    "color": "#4B2E4F",
+    "shelf": 7,
+    "aliases": [
+      "melanzana"
+    ]
+  },
+  {
+    "id": "funghi",
+    "name": "Funghi champignon",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0072,
+    "pack": 250,
+    "color": "#C9B190",
+    "shelf": 4,
+    "aliases": [
+      "funghi",
+      "champignon"
+    ]
+  },
+  {
+    "id": "porri",
+    "name": "Porro",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0036,
+    "pack": 400,
+    "color": "#B8CC8A",
+    "shelf": 10,
+    "aliases": [
+      "porri"
+    ]
+  },
+  {
+    "id": "zucca",
+    "name": "Zucca",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0022,
+    "pack": 1000,
+    "color": "#E4892C",
+    "shelf": 30
+  },
+  {
+    "id": "insalata",
+    "name": "Insalata mista",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0095,
+    "pack": 150,
+    "color": "#8DB45F",
+    "shelf": 4,
+    "aliases": [
+      "lattuga",
+      "insalata"
+    ]
+  },
+  {
+    "id": "rucola",
+    "name": "Rucola",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.012,
+    "pack": 100,
+    "color": "#5E8A3E",
+    "shelf": 4
+  },
+  {
+    "id": "cetrioli",
+    "name": "Cetriolo",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0028,
+    "pack": 400,
+    "color": "#6E9E58",
+    "shelf": 7,
+    "aliases": [
+      "cetrioli"
+    ]
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "category": "frutta",
+    "unit": "pz",
+    "price": 1.2,
+    "pack": 2,
+    "color": "#7B9A3C",
+    "shelf": 5
+  },
+  {
+    "id": "piselli",
+    "name": "Piselli",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0042,
+    "pack": 450,
+    "color": "#79A84A",
+    "shelf": 180,
+    "aliases": [
+      "pisello"
+    ]
+  },
+  {
+    "id": "fagiolini",
+    "name": "Fagiolini",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0049,
+    "pack": 400,
+    "color": "#5C8E3E",
+    "shelf": 5
+  },
+  {
+    "id": "cavolo_nero",
+    "name": "Cavolo nero",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0055,
+    "pack": 300,
+    "color": "#2F4A33",
+    "shelf": 6
+  },
+  {
+    "id": "asparagi",
+    "name": "Asparagi",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.011,
+    "pack": 500,
+    "color": "#7D9C48",
+    "shelf": 4
+  },
+  {
+    "id": "finocchi",
+    "name": "Finocchio",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0025,
+    "pack": 600,
+    "color": "#DCE3C1",
+    "shelf": 8,
+    "aliases": [
+      "finocchi"
+    ]
+  },
+  {
+    "id": "barbabietola",
+    "name": "Barbabietola cotta",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0045,
+    "pack": 500,
+    "color": "#7A1F3D",
+    "shelf": 10,
+    "aliases": [
+      "barbabietole",
+      "rapa rossa"
+    ]
+  },
+  {
+    "id": "mais",
+    "name": "Mais dolce",
+    "category": "verdura",
+    "unit": "g",
+    "price": 0.0052,
+    "pack": 300,
+    "color": "#EFC437",
+    "shelf": 365,
+    "aliases": [
+      "mais"
+    ]
+  },
+  {
+    "id": "limone",
+    "name": "Limone",
+    "category": "frutta",
+    "unit": "pz",
+    "price": 0.45,
+    "pack": 4,
+    "color": "#F1D54A",
+    "shelf": 21,
+    "aliases": [
+      "limoni"
+    ]
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "category": "frutta",
+    "unit": "pz",
+    "price": 0.32,
+    "pack": 5,
+    "color": "#F2D45C",
+    "shelf": 6,
+    "aliases": [
+      "banane"
+    ]
+  },
+  {
+    "id": "mela",
+    "name": "Mela",
+    "category": "frutta",
+    "unit": "pz",
+    "price": 0.45,
+    "pack": 6,
+    "color": "#C8483A",
+    "shelf": 25,
+    "aliases": [
+      "mele"
+    ]
+  },
+  {
+    "id": "frutti_bosco",
+    "name": "Frutti di bosco",
+    "category": "frutta",
+    "unit": "g",
+    "price": 0.016,
+    "pack": 250,
+    "color": "#5A2A4F",
+    "shelf": 4,
+    "aliases": [
+      "mirtilli",
+      "lamponi",
+      "frutti rossi"
+    ]
+  },
+  {
+    "id": "arancia",
+    "name": "Arancia",
+    "category": "frutta",
+    "unit": "pz",
+    "price": 0.4,
+    "pack": 6,
+    "color": "#EE8B2B",
+    "shelf": 20,
+    "aliases": [
+      "arance"
+    ]
+  },
+  {
+    "id": "pere",
+    "name": "Pera",
+    "category": "frutta",
+    "unit": "pz",
+    "price": 0.5,
+    "pack": 4,
+    "color": "#C9C06A",
+    "shelf": 10,
+    "aliases": [
+      "pere"
+    ]
+  },
+  {
+    "id": "datteri",
+    "name": "Datteri",
+    "category": "frutta",
+    "unit": "g",
+    "price": 0.014,
+    "pack": 200,
+    "color": "#6A3B22",
+    "shelf": 120
+  },
+  {
+    "id": "pollo",
+    "name": "Petto di pollo",
+    "category": "carne",
+    "unit": "g",
+    "price": 0.0125,
+    "pack": 500,
+    "color": "#E9C9A8",
+    "shelf": 3,
+    "animal": "carne",
+    "aliases": [
+      "pollo",
+      "petto di pollo"
+    ]
+  },
+  {
+    "id": "tacchino",
+    "name": "Fesa di tacchino",
+    "category": "carne",
+    "unit": "g",
+    "price": 0.0145,
+    "pack": 400,
+    "color": "#EBCDB0",
+    "shelf": 3,
+    "animal": "carne",
+    "aliases": [
+      "tacchino"
+    ]
+  },
+  {
+    "id": "manzo_macinato",
+    "name": "Macinato di manzo",
+    "category": "carne",
+    "unit": "g",
+    "price": 0.0135,
+    "pack": 500,
+    "color": "#9C3B2E",
+    "shelf": 2,
+    "animal": "carne",
+    "aliases": [
+      "macinato",
+      "carne macinata",
+      "manzo"
+    ]
+  },
+  {
+    "id": "manzo",
+    "name": "Straccetti di manzo",
+    "category": "carne",
+    "unit": "g",
+    "price": 0.022,
+    "pack": 400,
+    "color": "#8A2E26",
+    "shelf": 3,
+    "animal": "carne",
+    "aliases": [
+      "bistecca",
+      "straccetti"
+    ]
+  },
+  {
+    "id": "prosciutto",
+    "name": "Prosciutto crudo",
+    "category": "carne",
+    "unit": "g",
+    "price": 0.032,
+    "pack": 100,
+    "color": "#C9575A",
+    "shelf": 10,
+    "animal": "carne",
+    "aliases": [
+      "crudo"
+    ]
+  },
+  {
+    "id": "pancetta",
+    "name": "Pancetta a cubetti",
+    "category": "carne",
+    "unit": "g",
+    "price": 0.018,
+    "pack": 150,
+    "color": "#C46A5E",
+    "shelf": 20,
+    "animal": "carne",
+    "aliases": [
+      "pancetta",
+      "guanciale"
+    ]
+  },
+  {
+    "id": "salmone",
+    "name": "Filetto di salmone",
+    "category": "pesce",
+    "unit": "g",
+    "price": 0.028,
+    "pack": 300,
+    "color": "#EE8661",
+    "shelf": 2,
+    "animal": "pesce",
+    "allergens": [
+      "pesce"
+    ],
+    "aliases": [
+      "salmone"
+    ]
+  },
+  {
+    "id": "merluzzo",
+    "name": "Filetto di merluzzo",
+    "category": "pesce",
+    "unit": "g",
+    "price": 0.019,
+    "pack": 400,
+    "color": "#F0E8DA",
+    "shelf": 2,
+    "animal": "pesce",
+    "allergens": [
+      "pesce"
+    ],
+    "aliases": [
+      "merluzzo",
+      "pesce bianco"
+    ]
+  },
+  {
+    "id": "tonno",
+    "name": "Tonno al naturale",
+    "category": "pesce",
+    "unit": "g",
+    "price": 0.019,
+    "pack": 240,
+    "color": "#C99F86",
+    "shelf": 720,
+    "animal": "pesce",
+    "allergens": [
+      "pesce"
+    ],
+    "aliases": [
+      "tonno in scatola"
+    ]
+  },
+  {
+    "id": "gamberi",
+    "name": "Gamberi sgusciati",
+    "category": "pesce",
+    "unit": "g",
+    "price": 0.026,
+    "pack": 250,
+    "color": "#F09A7A",
+    "shelf": 2,
+    "animal": "pesce",
+    "allergens": [
+      "crostacei"
+    ],
+    "aliases": [
+      "gamberi",
+      "gamberetti"
+    ]
+  },
+  {
+    "id": "cozze",
+    "name": "Cozze",
+    "category": "pesce",
+    "unit": "g",
+    "price": 0.006,
+    "pack": 1000,
+    "color": "#2B2B3A",
+    "shelf": 2,
+    "animal": "pesce",
+    "allergens": [
+      "molluschi"
+    ]
+  },
+  {
+    "id": "uova",
+    "name": "Uova",
+    "category": "uova",
+    "unit": "pz",
+    "price": 0.38,
+    "pack": 6,
+    "color": "#F3C94E",
+    "shelf": 21,
+    "animal": "uova",
+    "allergens": [
+      "uova"
+    ],
+    "aliases": [
+      "uovo"
+    ]
+  },
+  {
+    "id": "latte",
+    "name": "Latte parzialmente scremato",
+    "category": "latticini",
+    "unit": "ml",
+    "price": 0.0016,
+    "pack": 1000,
+    "color": "#F7F3EA",
+    "shelf": 6,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ],
+    "aliases": [
+      "latte"
+    ]
+  },
+  {
+    "id": "yogurt_greco",
+    "name": "Yogurt greco",
+    "category": "latticini",
+    "unit": "g",
+    "price": 0.0075,
+    "pack": 500,
+    "color": "#F4F0E6",
+    "shelf": 14,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ],
+    "aliases": [
+      "yogurt"
+    ]
+  },
+  {
+    "id": "parmigiano",
+    "name": "Parmigiano Reggiano",
+    "category": "latticini",
+    "unit": "g",
+    "price": 0.024,
+    "pack": 200,
+    "color": "#E9D48F",
+    "shelf": 40,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ],
+    "aliases": [
+      "parmigiano",
+      "grana"
+    ]
+  },
+  {
+    "id": "mozzarella",
+    "name": "Mozzarella",
+    "category": "latticini",
+    "unit": "g",
+    "price": 0.011,
+    "pack": 250,
+    "color": "#F8F5EE",
+    "shelf": 5,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ]
+  },
+  {
+    "id": "ricotta",
+    "name": "Ricotta",
+    "category": "latticini",
+    "unit": "g",
+    "price": 0.0085,
+    "pack": 250,
+    "color": "#F6F2E7",
+    "shelf": 6,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ]
+  },
+  {
+    "id": "feta",
+    "name": "Feta",
+    "category": "latticini",
+    "unit": "g",
+    "price": 0.016,
+    "pack": 200,
+    "color": "#F2EEE2",
+    "shelf": 14,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ]
+  },
+  {
+    "id": "burro",
+    "name": "Burro",
+    "category": "latticini",
+    "unit": "g",
+    "price": 0.012,
+    "pack": 250,
+    "color": "#F4DE8E",
+    "shelf": 45,
+    "animal": "latticini",
+    "allergens": [
+      "lattosio"
+    ]
+  },
+  {
+    "id": "bevanda_avena",
+    "name": "Bevanda di avena",
+    "category": "dispensa",
+    "unit": "ml",
+    "price": 0.0022,
+    "pack": 1000,
+    "color": "#EADDC4",
+    "shelf": 10,
+    "allergens": [
+      "glutine"
+    ],
+    "aliases": [
+      "latte di avena"
+    ]
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu",
+    "category": "legumi",
+    "unit": "g",
+    "price": 0.011,
+    "pack": 250,
+    "color": "#EFE8D4",
+    "shelf": 10,
+    "allergens": [
+      "soia"
+    ]
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta di semola",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0019,
+    "pack": 500,
+    "color": "#E8C978",
+    "shelf": 540,
+    "allergens": [
+      "glutine"
+    ],
+    "aliases": [
+      "spaghetti",
+      "penne",
+      "fusilli",
+      "rigatoni"
+    ]
+  },
+  {
+    "id": "pasta_integrale",
+    "name": "Pasta integrale",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0028,
+    "pack": 500,
+    "color": "#B98B52",
+    "shelf": 540,
+    "allergens": [
+      "glutine"
+    ]
+  },
+  {
+    "id": "riso",
+    "name": "Riso Carnaroli",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0042,
+    "pack": 1000,
+    "color": "#F1EADB",
+    "shelf": 540,
+    "aliases": [
+      "riso",
+      "carnaroli"
+    ]
+  },
+  {
+    "id": "riso_basmati",
+    "name": "Riso basmati",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0038,
+    "pack": 1000,
+    "color": "#F2ECDF",
+    "shelf": 540,
+    "aliases": [
+      "basmati"
+    ]
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.011,
+    "pack": 400,
+    "color": "#E3D3A8",
+    "shelf": 365
+  },
+  {
+    "id": "farro",
+    "name": "Farro perlato",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0045,
+    "pack": 500,
+    "color": "#C9A46A",
+    "shelf": 365,
+    "allergens": [
+      "glutine"
+    ],
+    "aliases": [
+      "farro"
+    ]
+  },
+  {
+    "id": "orzo",
+    "name": "Orzo perlato",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0036,
+    "pack": 500,
+    "color": "#D7BE88",
+    "shelf": 365,
+    "allergens": [
+      "glutine"
+    ]
+  },
+  {
+    "id": "cous_cous",
+    "name": "Cous cous",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0045,
+    "pack": 500,
+    "color": "#E6CF8E",
+    "shelf": 365,
+    "allergens": [
+      "glutine"
+    ],
+    "aliases": [
+      "couscous"
+    ]
+  },
+  {
+    "id": "avena",
+    "name": "Fiocchi d'avena",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0034,
+    "pack": 500,
+    "color": "#DCC795",
+    "shelf": 270,
+    "allergens": [
+      "glutine"
+    ],
+    "aliases": [
+      "avena",
+      "porridge"
+    ]
+  },
+  {
+    "id": "pane",
+    "name": "Pane integrale",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0055,
+    "pack": 400,
+    "color": "#A9743F",
+    "shelf": 4,
+    "allergens": [
+      "glutine"
+    ],
+    "aliases": [
+      "pane"
+    ]
+  },
+  {
+    "id": "farina",
+    "name": "Farina 00",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0011,
+    "pack": 1000,
+    "color": "#F6F1E4",
+    "shelf": 300,
+    "allergens": [
+      "glutine"
+    ],
+    "staple": true
+  },
+  {
+    "id": "polenta",
+    "name": "Farina di mais",
+    "category": "cereali",
+    "unit": "g",
+    "price": 0.0026,
+    "pack": 500,
+    "color": "#EDB938",
+    "shelf": 300,
+    "aliases": [
+      "polenta"
+    ]
+  },
+  {
+    "id": "tortillas",
+    "name": "Tortillas di mais",
+    "category": "cereali",
+    "unit": "pz",
+    "price": 0.35,
+    "pack": 8,
+    "color": "#E7CB86",
+    "shelf": 30
+  },
+  {
+    "id": "ceci",
+    "name": "Ceci cotti",
+    "category": "legumi",
+    "unit": "g",
+    "price": 0.0034,
+    "pack": 400,
+    "color": "#D8B670",
+    "shelf": 720,
+    "aliases": [
+      "ceci"
+    ]
+  },
+  {
+    "id": "lenticchie",
+    "name": "Lenticchie rosse",
+    "category": "legumi",
+    "unit": "g",
+    "price": 0.0048,
+    "pack": 500,
+    "color": "#D9763F",
+    "shelf": 365,
+    "aliases": [
+      "lenticchie"
+    ]
+  },
+  {
+    "id": "fagioli",
+    "name": "Fagioli cannellini",
+    "category": "legumi",
+    "unit": "g",
+    "price": 0.0032,
+    "pack": 400,
+    "color": "#EEE5CF",
+    "shelf": 720,
+    "aliases": [
+      "fagioli",
+      "cannellini"
+    ]
+  },
+  {
+    "id": "fagioli_neri",
+    "name": "Fagioli neri",
+    "category": "legumi",
+    "unit": "g",
+    "price": 0.0042,
+    "pack": 400,
+    "color": "#2C2430",
+    "shelf": 720
+  },
+  {
+    "id": "edamame",
+    "name": "Edamame",
+    "category": "legumi",
+    "unit": "g",
+    "price": 0.0095,
+    "pack": 400,
+    "color": "#6FA04A",
+    "shelf": 180,
+    "allergens": [
+      "soia"
+    ]
+  },
+  {
+    "id": "mandorle",
+    "name": "Mandorle",
+    "category": "frutta_secca",
+    "unit": "g",
+    "price": 0.022,
+    "pack": 200,
+    "color": "#B98457",
+    "shelf": 180,
+    "allergens": [
+      "frutta_a_guscio"
+    ]
+  },
+  {
+    "id": "noci",
+    "name": "Noci",
+    "category": "frutta_secca",
+    "unit": "g",
+    "price": 0.024,
+    "pack": 200,
+    "color": "#8C6540",
+    "shelf": 180,
+    "allergens": [
+      "frutta_a_guscio"
+    ]
+  },
+  {
+    "id": "pinoli",
+    "name": "Pinoli",
+    "category": "frutta_secca",
+    "unit": "g",
+    "price": 0.07,
+    "pack": 80,
+    "color": "#EAD7A2",
+    "shelf": 120,
+    "allergens": [
+      "frutta_a_guscio"
+    ]
+  },
+  {
+    "id": "burro_arachidi",
+    "name": "Burro di arachidi",
+    "category": "frutta_secca",
+    "unit": "g",
+    "price": 0.012,
+    "pack": 350,
+    "color": "#B07A3E",
+    "shelf": 180,
+    "allergens": [
+      "arachidi"
+    ]
+  },
+  {
+    "id": "semi_chia",
+    "name": "Semi di chia",
+    "category": "frutta_secca",
+    "unit": "g",
+    "price": 0.018,
+    "pack": 200,
+    "color": "#5E5A55",
+    "shelf": 365
+  },
+  {
+    "id": "sesamo",
+    "name": "Semi di sesamo",
+    "category": "frutta_secca",
+    "unit": "g",
+    "price": 0.014,
+    "pack": 150,
+    "color": "#E6D7AE",
+    "shelf": 365,
+    "allergens": [
+      "sesamo"
+    ]
+  },
+  {
+    "id": "tahina",
+    "name": "Tahina",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.022,
+    "pack": 200,
+    "color": "#CDB07A",
+    "shelf": 180,
+    "allergens": [
+      "sesamo"
+    ]
+  },
+  {
+    "id": "olio_evo",
+    "name": "Olio extravergine",
+    "category": "dispensa",
+    "unit": "ml",
+    "price": 0.011,
+    "pack": 750,
+    "color": "#B9A63A",
+    "shelf": 365,
+    "staple": true,
+    "aliases": [
+      "olio"
+    ]
+  },
+  {
+    "id": "sale",
+    "name": "Sale marino",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.0008,
+    "pack": 1000,
+    "color": "#FFFFFF",
+    "shelf": 3650,
+    "staple": true,
+    "aliases": [
+      "sale"
+    ]
+  },
+  {
+    "id": "pepe",
+    "name": "Pepe nero",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.04,
+    "pack": 50,
+    "color": "#2A2522",
+    "shelf": 730,
+    "staple": true
+  },
+  {
+    "id": "brodo_vegetale",
+    "name": "Brodo vegetale",
+    "category": "dispensa",
+    "unit": "ml",
+    "price": 0.0018,
+    "pack": 1000,
+    "color": "#C9A14A",
+    "shelf": 365,
+    "allergens": [
+      "sedano"
+    ],
+    "aliases": [
+      "brodo"
+    ]
+  },
+  {
+    "id": "salsa_soia",
+    "name": "Salsa di soia",
+    "category": "dispensa",
+    "unit": "ml",
+    "price": 0.012,
+    "pack": 150,
+    "color": "#3B2317",
+    "shelf": 365,
+    "allergens": [
+      "soia",
+      "glutine"
+    ],
+    "aliases": [
+      "soia"
+    ]
+  },
+  {
+    "id": "latte_cocco",
+    "name": "Latte di cocco",
+    "category": "dispensa",
+    "unit": "ml",
+    "price": 0.0068,
+    "pack": 400,
+    "color": "#F4F1E8",
+    "shelf": 540
+  },
+  {
+    "id": "curry",
+    "name": "Curry in polvere",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.06,
+    "pack": 40,
+    "color": "#D8A12A",
+    "shelf": 540,
+    "staple": true
+  },
+  {
+    "id": "paprika",
+    "name": "Paprika dolce",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.05,
+    "pack": 40,
+    "color": "#C23B22",
+    "shelf": 540,
+    "staple": true
+  },
+  {
+    "id": "cumino",
+    "name": "Cumino",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.06,
+    "pack": 40,
+    "color": "#8E6A35",
+    "shelf": 540,
+    "staple": true
+  },
+  {
+    "id": "zenzero",
+    "name": "Zenzero fresco",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.012,
+    "pack": 100,
+    "color": "#D9B26A",
+    "shelf": 21
+  },
+  {
+    "id": "miele",
+    "name": "Miele",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.014,
+    "pack": 400,
+    "color": "#E1A132",
+    "shelf": 730,
+    "animal": "miele"
+  },
+  {
+    "id": "cacao",
+    "name": "Cacao amaro",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.028,
+    "pack": 75,
+    "color": "#4A2C1E",
+    "shelf": 540
+  },
+  {
+    "id": "aceto_balsamico",
+    "name": "Aceto balsamico",
+    "category": "dispensa",
+    "unit": "ml",
+    "price": 0.012,
+    "pack": 250,
+    "color": "#3A1E1A",
+    "shelf": 1000,
+    "staple": true,
+    "allergens": [
+      "solfiti"
+    ]
+  },
+  {
+    "id": "senape",
+    "name": "Senape di Digione",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.016,
+    "pack": 200,
+    "color": "#C9A02E",
+    "shelf": 365,
+    "allergens": [
+      "senape"
+    ]
+  },
+  {
+    "id": "olive",
+    "name": "Olive taggiasche",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.028,
+    "pack": 180,
+    "color": "#4A3A2A",
+    "shelf": 180,
+    "aliases": [
+      "olive"
+    ]
+  },
+  {
+    "id": "capperi",
+    "name": "Capperi",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.03,
+    "pack": 100,
+    "color": "#5C6B3A",
+    "shelf": 365
+  },
+  {
+    "id": "cetriolini",
+    "name": "Cetriolini sott’aceto",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.009,
+    "pack": 300,
+    "color": "#7A8A3C",
+    "shelf": 365,
+    "aliases": [
+      "cetriolini",
+      "sottaceti"
+    ]
+  },
+  {
+    "id": "jalapeno",
+    "name": "Jalapeño a fette",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.0095,
+    "pack": 380,
+    "color": "#6F8F2E",
+    "shelf": 365,
+    "aliases": [
+      "jalapeño",
+      "jalapeno",
+      "peperoncini"
+    ]
+  },
+  {
+    "id": "lievito",
+    "name": "Lievito per dolci",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 0.03,
+    "pack": 48,
+    "color": "#F4F0E8",
+    "shelf": 365,
+    "staple": true
+  },
+  {
+    "id": "zafferano",
+    "name": "Zafferano",
+    "category": "dispensa",
+    "unit": "g",
+    "price": 3.2,
+    "pack": 0.3,
+    "color": "#E6A21E",
+    "shelf": 720
+  },
+  {
+    "id": "basilico",
+    "name": "Basilico",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.05,
+    "pack": 30,
+    "color": "#3F7A3A",
+    "shelf": 5
+  },
+  {
+    "id": "prezzemolo",
+    "name": "Prezzemolo",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.035,
+    "pack": 30,
+    "color": "#4C8A3E",
+    "shelf": 6
+  },
+  {
+    "id": "rosmarino",
+    "name": "Rosmarino",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.04,
+    "pack": 20,
+    "color": "#4E6B4A",
+    "shelf": 10
+  },
+  {
+    "id": "menta",
+    "name": "Menta",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.05,
+    "pack": 20,
+    "color": "#5FA06A",
+    "shelf": 5
+  },
+  {
+    "id": "coriandolo",
+    "name": "Coriandolo",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.06,
+    "pack": 20,
+    "color": "#5E9A48",
+    "shelf": 5
+  },
+  {
+    "id": "erba_cipollina",
+    "name": "Erba cipollina",
+    "category": "erbe",
+    "unit": "g",
+    "price": 0.06,
+    "pack": 20,
+    "color": "#5B8E3C",
+    "shelf": 5
+  }
+]

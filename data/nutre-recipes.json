@@ -1,0 +1,4204 @@
+{
+  "version": 1,
+  "count": 33,
+  "recipes": [
+    {
+      "id": "porridge-avena-frutti-bosco",
+      "name": "Porridge di avena, frutti di bosco e chia",
+      "description": "Avena cotta nella bevanda vegetale, completata da frutti di bosco e mandorle tostate.",
+      "meals": [
+        "colazione"
+      ],
+      "timeMinutes": 10,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Nordeuropea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "frutta_a_guscio",
+        "glutine"
+      ],
+      "goals": [
+        "energia",
+        "digestione"
+      ],
+      "costPerPortionEur": 2.13,
+      "nutritionPerPortion": {
+        "kcal": 370,
+        "protein": 9,
+        "carbs": 51,
+        "fat": 13,
+        "fiber": 10
+      },
+      "ingredients": [
+        {
+          "id": "mandorle",
+          "name": "Mandorle",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "id": "avena",
+          "name": "Fiocchi d'avena",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "bevanda_avena",
+          "name": "Bevanda di avena",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "id": "semi_chia",
+          "name": "Semi di chia",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "frutti_bosco",
+          "name": "Frutti di bosco",
+          "quantity": 150,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Mandorle",
+          "text": "Trita le mandorle per 3 secondi a velocità 6 e trasferiscile in una ciotola.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 6
+        },
+        {
+          "n": 2,
+          "title": "Cottura avena",
+          "text": "Versa avena e bevanda di avena nel recipiente. Cuoci 6 minuti a 90 °C, velocità 2, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 6,
+          "temperatureC": 90,
+          "speed": 2
+        },
+        {
+          "n": 3,
+          "title": "Chia",
+          "text": "Aggiungi i semi di chia e mescola 30 secondi a velocità 2.",
+          "mode": "mescola",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 2
+        },
+        {
+          "n": 4,
+          "title": "Servizio",
+          "text": "Distribuisci nelle ciotole e completa con frutti di bosco e mandorle tritate.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "yogurt-greco-pera-noci",
+      "name": "Yogurt greco, pera e noci",
+      "description": "Yogurt greco con composta tiepida di pera al miele, avena tostata e noci.",
+      "meals": [
+        "colazione"
+      ],
+      "timeMinutes": 8,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Mediterranea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "frutta_a_guscio",
+        "glutine",
+        "lattosio"
+      ],
+      "goals": [
+        "muscolo",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 2.29,
+      "nutritionPerPortion": {
+        "kcal": 400,
+        "protein": 21,
+        "carbs": 48,
+        "fat": 14,
+        "fiber": 7
+      },
+      "ingredients": [
+        {
+          "id": "noci",
+          "name": "Noci",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "pere",
+          "name": "Pera",
+          "quantity": 2,
+          "unit": "pz"
+        },
+        {
+          "id": "miele",
+          "name": "Miele",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "avena",
+          "name": "Fiocchi d'avena",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "yogurt_greco",
+          "name": "Yogurt greco",
+          "quantity": 340,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Noci",
+          "text": "Trita grossolanamente le noci per 2 secondi a velocità 5. Tieni da parte.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Composta",
+          "text": "Inserisci le pere a cubetti, il miele e i fiocchi d’avena. Cuoci 4 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 4,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Servizio",
+          "text": "Distribuisci lo yogurt nelle coppe e completa con la composta tiepida e le noci.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "pancake-avena-banana",
+      "name": "Pancake di avena e banana",
+      "description": "Pastella senza zuccheri aggiunti, frullata nel robot e cotta in padella, con frutti di bosco.",
+      "meals": [
+        "colazione"
+      ],
+      "timeMinutes": 15,
+      "servings": 2,
+      "difficulty": 2,
+      "cuisine": "Internazionale",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "glutine",
+        "uova",
+        "lattosio"
+      ],
+      "goals": [
+        "energia",
+        "varieta"
+      ],
+      "costPerPortionEur": 2.01,
+      "nutritionPerPortion": {
+        "kcal": 450,
+        "protein": 16,
+        "carbs": 69,
+        "fat": 12,
+        "fiber": 10
+      },
+      "ingredients": [
+        {
+          "id": "avena",
+          "name": "Fiocchi d'avena",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "quantity": 2,
+          "unit": "pz"
+        },
+        {
+          "id": "uova",
+          "name": "Uova",
+          "quantity": 2,
+          "unit": "pz"
+        },
+        {
+          "id": "latte",
+          "name": "Latte parzialmente scremato",
+          "quantity": 120,
+          "unit": "ml"
+        },
+        {
+          "id": "lievito",
+          "name": "Lievito per dolci",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "id": "frutti_bosco",
+          "name": "Frutti di bosco",
+          "quantity": 120,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Farina di avena",
+          "text": "Polverizza i fiocchi d’avena per 20 secondi a velocità 8.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 8
+        },
+        {
+          "n": 2,
+          "title": "Pastella",
+          "text": "Aggiungi banana a pezzi, uova, latte e lievito. Frulla 30 secondi a velocità 4.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 3,
+          "title": "Cottura",
+          "text": "Scalda una padella antiaderente appena unta d’olio. Cuoci un mestolo di pastella per volta, 2 minuti per lato.",
+          "mode": "manuale",
+          "minutes": 11,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 4,
+          "title": "Servizio",
+          "text": "Impila i pancake e completa con i frutti di bosco.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "toast-avocado-uovo",
+      "name": "Toast integrale, avocado e uovo morbido",
+      "description": "Pane integrale tostato, crema di avocado al limone e uovo cotto al vapore.",
+      "meals": [
+        "colazione"
+      ],
+      "timeMinutes": 15,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Contemporanea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "uova",
+        "glutine"
+      ],
+      "goals": [
+        "equilibrio",
+        "energia"
+      ],
+      "costPerPortionEur": 1.72,
+      "nutritionPerPortion": {
+        "kcal": 360,
+        "protein": 14,
+        "carbs": 33,
+        "fat": 18,
+        "fiber": 10
+      },
+      "ingredients": [
+        {
+          "id": "uova",
+          "name": "Uova",
+          "quantity": 2,
+          "unit": "pz"
+        },
+        {
+          "id": "avocado",
+          "name": "Avocado",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 0.5,
+          "unit": "pz"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "id": "pane",
+          "name": "Pane integrale",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "id": "pomodorini",
+          "name": "Pomodorini",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Uova al vapore",
+          "text": "Versa 800 ml di acqua nel recipiente. Metti le uova nel cestello, inseriscilo e chiudi il coperchio con il tappo. Cuoci 12 minuti a temperatura vapore, velocità 1, per un tuorlo morbido.",
+          "mode": "vapore",
+          "minutes": 12,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 2,
+          "title": "Crema di avocado",
+          "text": "Togli il cestello e svuota il recipiente. Lavora avocado, succo di limone, sale e pepe 10 secondi a velocità 4.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 3,
+          "title": "Composizione",
+          "text": "Tosta il pane, spalma la crema e completa con pomodorini a spicchi e uova sgusciate.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "smoothie-bowl-cacao-banana",
+      "name": "Smoothie bowl cacao, banana e arachidi",
+      "description": "Base cremosa di banana e cacao amaro addolcita con datteri, senza zuccheri raffinati.",
+      "meals": [
+        "colazione"
+      ],
+      "timeMinutes": 8,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Contemporanea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "arachidi",
+        "glutine"
+      ],
+      "goals": [
+        "energia"
+      ],
+      "costPerPortionEur": 1.46,
+      "nutritionPerPortion": {
+        "kcal": 390,
+        "protein": 9,
+        "carbs": 68,
+        "fat": 12,
+        "fiber": 10
+      },
+      "ingredients": [
+        {
+          "id": "datteri",
+          "name": "Datteri",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "quantity": 3,
+          "unit": "pz"
+        },
+        {
+          "id": "cacao",
+          "name": "Cacao amaro",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "burro_arachidi",
+          "name": "Burro di arachidi",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "bevanda_avena",
+          "name": "Bevanda di avena",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "id": "semi_chia",
+          "name": "Semi di chia",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Datteri",
+          "text": "Trita i datteri snocciolati per 10 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Frullato",
+          "text": "Aggiungi banana a pezzi, cacao, burro di arachidi e bevanda di avena. Frulla 40 secondi a velocità 8 fino a ottenere una crema liscia.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 8
+        },
+        {
+          "n": 3,
+          "title": "Servizio",
+          "text": "Versa nelle ciotole e completa con i semi di chia.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "uova-strapazzate-spinaci-feta",
+      "name": "Uova strapazzate, spinaci e feta",
+      "description": "Uova cotte a temperatura controllata con spinaci freschi e feta, su pane integrale.",
+      "meals": [
+        "colazione",
+        "pranzo"
+      ],
+      "timeMinutes": 12,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Mediterranea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "uova",
+        "lattosio",
+        "glutine"
+      ],
+      "goals": [
+        "muscolo",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 2.05,
+      "nutritionPerPortion": {
+        "kcal": 390,
+        "protein": 23,
+        "carbs": 22,
+        "fat": 23,
+        "fiber": 5
+      },
+      "ingredients": [
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "id": "spinaci",
+          "name": "Spinaci freschi",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "uova",
+          "name": "Uova",
+          "quantity": 4,
+          "unit": "pz"
+        },
+        {
+          "id": "feta",
+          "name": "Feta",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "id": "pane",
+          "name": "Pane integrale",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Spinaci",
+          "text": "Versa l’olio e gli spinaci. Cuoci 3 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 3,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 2,
+          "title": "Uova",
+          "text": "Aggiungi le uova sbattute e la feta sbriciolata. Cuoci 4 minuti a 90 °C, velocità 1, in senso antiorario, fino a consistenza cremosa e uova rapprese.",
+          "mode": "cuoci",
+          "minutes": 4,
+          "temperatureC": 90,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Servizio",
+          "text": "Tosta il pane e servi le uova calde con pepe nero macinato.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "overnight-oats-mela-noci",
+      "name": "Overnight oats, mela e noci",
+      "description": "Avena lasciata riposare nello yogurt durante la notte, con mela tritata e noci.",
+      "meals": [
+        "colazione"
+      ],
+      "timeMinutes": 10,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Nordeuropea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "glutine",
+        "lattosio",
+        "frutta_a_guscio"
+      ],
+      "goals": [
+        "digestione",
+        "energia"
+      ],
+      "costPerPortionEur": 1.54,
+      "nutritionPerPortion": {
+        "kcal": 385,
+        "protein": 19,
+        "carbs": 50,
+        "fat": 13,
+        "fiber": 7
+      },
+      "ingredients": [
+        {
+          "id": "mela",
+          "name": "Mela",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "avena",
+          "name": "Fiocchi d'avena",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "yogurt_greco",
+          "name": "Yogurt greco",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "latte",
+          "name": "Latte parzialmente scremato",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "id": "miele",
+          "name": "Miele",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "noci",
+          "name": "Noci",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Mela",
+          "text": "Trita la mela a pezzi per 4 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Base",
+          "text": "Aggiungi avena, yogurt, latte e miele. Mescola 20 secondi a velocità 2, in senso antiorario.",
+          "mode": "mescola",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 2
+        },
+        {
+          "n": 3,
+          "title": "Riposo",
+          "text": "Distribuisci in barattoli, completa con le noci spezzettate e conserva in frigorifero per almeno 6 ore.",
+          "mode": "manuale",
+          "minutes": 3,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "bowl-pollo-zucchine-quinoa",
+      "name": "Bowl di pollo, zucchine e quinoa",
+      "description": "Pollo e zucchine cotti a vapore, quinoa e salsa di yogurt greco al limone e menta.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 40,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Mediterranea contemporanea",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [
+        "lattosio"
+      ],
+      "goals": [
+        "muscolo",
+        "equilibrio",
+        "leggerezza"
+      ],
+      "costPerPortionEur": 4.08,
+      "nutritionPerPortion": {
+        "kcal": 560,
+        "protein": 50,
+        "carbs": 50,
+        "fat": 15,
+        "fiber": 7
+      },
+      "ingredients": [
+        {
+          "id": "yogurt_greco",
+          "name": "Yogurt greco",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "menta",
+          "name": "Menta",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "quinoa",
+          "name": "Quinoa",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "id": "pollo",
+          "name": "Petto di pollo",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "zucchine",
+          "name": "Zucchine",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Salsa allo yogurt",
+          "text": "Inserisci yogurt greco, succo di limone e menta. Emulsiona 20 secondi a velocità 3 e conserva la salsa in frigorifero.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 3
+        },
+        {
+          "n": 2,
+          "title": "Quinoa",
+          "text": "Metti nel recipiente la quinoa sciacquata e 300 ml di acqua. Cuoci 15 minuti a 100 °C, velocità 1, in senso antiorario, poi trasferiscila in una ciotola e coprila.",
+          "mode": "cuoci",
+          "minutes": 15,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Cottura a vapore",
+          "text": "Sciacqua il recipiente e versa 800 ml di acqua. Metti nel cestello il pollo a listarelle di 1 cm e le zucchine a rondelle, sala, inseriscilo e chiudi il coperchio con il tappo. Cuoci 20 minuti a temperatura vapore, velocità 1.",
+          "mode": "vapore",
+          "minutes": 20,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Condimento",
+          "text": "Condisci la quinoa con olio e pepe e sgranala con una forchetta.",
+          "mode": "manuale",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 5,
+          "title": "Composizione",
+          "text": "Componi le bowl con quinoa, pollo e zucchine; completa con la salsa allo yogurt.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "pollo-curry-zucchine-basmati",
+      "name": "Pollo al curry, zucchine e riso basmati",
+      "description": "Bocconcini di pollo in salsa di latte di cocco e curry, con zucchine e riso basmati.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 35,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Indiana · rivisitata",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [],
+      "goals": [
+        "energia",
+        "muscolo"
+      ],
+      "costPerPortionEur": 2.82,
+      "nutritionPerPortion": {
+        "kcal": 545,
+        "protein": 36,
+        "carbs": 62,
+        "fat": 16,
+        "fiber": 3
+      },
+      "ingredients": [
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "pollo",
+          "name": "Petto di pollo",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "id": "zucchine",
+          "name": "Zucchine",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "curry",
+          "name": "Curry in polvere",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "id": "latte_cocco",
+          "name": "Latte di cocco",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "riso_basmati",
+          "name": "Riso basmati",
+          "quantity": 280,
+          "unit": "g"
+        },
+        {
+          "id": "coriandolo",
+          "name": "Coriandolo",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Trito",
+          "text": "Trita la cipolla 4 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 3 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 3,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Curry",
+          "text": "Unisci pollo a bocconcini, zucchine a cubetti, curry, latte di cocco e sale. Cuoci 18 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 18,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Riso",
+          "text": "In parallelo, cuoci il riso basmati in acqua bollente salata per 12 minuti e scolalo.",
+          "mode": "manuale",
+          "minutes": 12,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Servi il curry sul riso e completa con coriandolo fresco.",
+          "mode": "manuale",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "polpette-manzo-sugo",
+      "name": "Polpette di manzo al sugo",
+      "description": "Polpette tenere cotte nel sugo di pomodoro, con basilico fresco.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 45,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Italiana",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [
+        "glutine",
+        "lattosio",
+        "uova"
+      ],
+      "goals": [
+        "muscolo",
+        "energia"
+      ],
+      "costPerPortionEur": 2.54,
+      "nutritionPerPortion": {
+        "kcal": 450,
+        "protein": 31,
+        "carbs": 18,
+        "fat": 27,
+        "fiber": 3
+      },
+      "ingredients": [
+        {
+          "id": "pane",
+          "name": "Pane integrale",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "id": "manzo_macinato",
+          "name": "Macinato di manzo",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "id": "uova",
+          "name": "Uova",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "passata",
+          "name": "Passata di pomodoro",
+          "quantity": 700,
+          "unit": "g"
+        },
+        {
+          "id": "basilico",
+          "name": "Basilico",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Pangrattato",
+          "text": "Grattugia pane raffermo e Parmigiano 10 secondi a velocità 8.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 8
+        },
+        {
+          "n": 2,
+          "title": "Impasto",
+          "text": "Aggiungi macinato, uovo e sale. Impasta 30 secondi a velocità 4, in senso antiorario. Forma 16 polpette e tienile da parte su un piatto.",
+          "mode": "impasta",
+          "minutes": 6,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 3,
+          "title": "Base del sugo",
+          "text": "Trita la cipolla 4 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 4,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 3 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 3,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Cottura nel sugo",
+          "text": "Unisci la passata e adagia le polpette nel sugo. Cuoci 25 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 25,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 6,
+          "title": "Servizio",
+          "text": "Trasferisci polpette e sugo in un piatto da portata e completa con basilico fresco.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "straccetti-manzo-rucola",
+      "name": "Straccetti di manzo, rucola e Parmigiano",
+      "description": "Manzo scottato al rosmarino con rucola, scaglie di Parmigiano e aceto balsamico.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 15,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Italiana · Toscana",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [
+        "lattosio",
+        "solfiti"
+      ],
+      "goals": [
+        "muscolo",
+        "leggerezza"
+      ],
+      "costPerPortionEur": 4.34,
+      "nutritionPerPortion": {
+        "kcal": 340,
+        "protein": 38,
+        "carbs": 4,
+        "fat": 18,
+        "fiber": 1
+      },
+      "ingredients": [
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "rosmarino",
+          "name": "Rosmarino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "manzo",
+          "name": "Straccetti di manzo",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "rucola",
+          "name": "Rucola",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "aceto_balsamico",
+          "name": "Aceto balsamico",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Padella",
+          "text": "Scalda una padella in ghisa con olio e rosmarino per 2 minuti a fiamma vivace.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 2,
+          "title": "Cottura",
+          "text": "Scotta gli straccetti per 3 minuti, girandoli una volta, fino a cottura completa. Sala a fine cottura.",
+          "mode": "manuale",
+          "minutes": 4,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 3,
+          "title": "Servizio",
+          "text": "Disponi la rucola nei piatti, adagia la carne e completa con scaglie di Parmigiano, aceto balsamico e pepe.",
+          "mode": "manuale",
+          "minutes": 3,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "tacchino-limone-fagiolini",
+      "name": "Fesa di tacchino al limone e fagiolini",
+      "description": "Fettine di tacchino e fagiolini cotti a vapore, con emulsione di limone e prezzemolo.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 22,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Mediterranea",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [],
+      "goals": [
+        "leggerezza",
+        "muscolo"
+      ],
+      "costPerPortionEur": 3.41,
+      "nutritionPerPortion": {
+        "kcal": 300,
+        "protein": 38,
+        "carbs": 9,
+        "fat": 12,
+        "fiber": 4
+      },
+      "ingredients": [
+        {
+          "id": "tacchino",
+          "name": "Fesa di tacchino",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "fagiolini",
+          "name": "Fagiolini",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "prezzemolo",
+          "name": "Prezzemolo",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Preparazione",
+          "text": "Versa 800 ml di acqua nel recipiente.",
+          "mode": "manuale",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 2,
+          "title": "Cottura a vapore",
+          "text": "Metti nel cestello i fagiolini e sopra le fettine di tacchino salate. Inserisci il cestello e chiudi il coperchio con il tappo. Cuoci 18 minuti a temperatura vapore, velocità 1.",
+          "mode": "vapore",
+          "minutes": 18,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Emulsione",
+          "text": "Togli il cestello, tienilo coperto e svuota il recipiente. Emulsiona succo di limone, olio, prezzemolo e pepe 15 secondi a velocità 4.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 4,
+          "title": "Servizio",
+          "text": "Servi tacchino e fagiolini nappati con l’emulsione.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "chili-con-carne",
+      "name": "Chili con carne e fagioli neri",
+      "description": "Stufato speziato di manzo, fagioli neri, peperoni e mais, servito con riso basmati.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 50,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Tex-Mex",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [],
+      "goals": [
+        "energia",
+        "muscolo"
+      ],
+      "costPerPortionEur": 2.9,
+      "nutritionPerPortion": {
+        "kcal": 660,
+        "protein": 33,
+        "carbs": 78,
+        "fat": 22,
+        "fiber": 10
+      },
+      "ingredients": [
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "id": "peperoni",
+          "name": "Peperoni",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "manzo_macinato",
+          "name": "Macinato di manzo",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "cumino",
+          "name": "Cumino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "paprika",
+          "name": "Paprika dolce",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "id": "passata",
+          "name": "Passata di pomodoro",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "fagioli_neri",
+          "name": "Fagioli neri",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "mais",
+          "name": "Mais dolce",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "riso_basmati",
+          "name": "Riso basmati",
+          "quantity": 240,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Verdure",
+          "text": "Trita cipolla e peperoni 5 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Soffritto",
+          "text": "Aggiungi l’olio e rosola 4 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 4,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Carne e spezie",
+          "text": "Unisci macinato, cumino e paprika. Rosola 5 minuti a 120 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 5,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Stufatura",
+          "text": "Aggiungi passata, fagioli neri sgocciolati, mais e sale. Cuoci 25 minuti a 100 °C, velocità 1, in senso antiorario, senza coperchio, perché il fondo si restringa.",
+          "mode": "cuoci",
+          "minutes": 25,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Riso",
+          "text": "In parallelo, cuoci il riso basmati in acqua bollente salata per 12 minuti e servilo con il chili.",
+          "mode": "manuale",
+          "minutes": 12,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "tacos-pollo-mais-avocado",
+      "name": "Tacos di pollo, mais e avocado",
+      "description": "Tortillas di mais con pollo alla paprika, crema di avocado al limone e cipolla rossa.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 28,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Messicana",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [],
+      "goals": [
+        "varieta",
+        "muscolo"
+      ],
+      "costPerPortionEur": 3.32,
+      "nutritionPerPortion": {
+        "kcal": 440,
+        "protein": 32,
+        "carbs": 38,
+        "fat": 18,
+        "fiber": 9
+      },
+      "ingredients": [
+        {
+          "id": "avocado",
+          "name": "Avocado",
+          "quantity": 2,
+          "unit": "pz"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "coriandolo",
+          "name": "Coriandolo",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "cipolla_rossa",
+          "name": "Cipolla rossa",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "pollo",
+          "name": "Petto di pollo",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "id": "paprika",
+          "name": "Paprika dolce",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "mais",
+          "name": "Mais dolce",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "tortillas",
+          "name": "Tortillas di mais",
+          "quantity": 8,
+          "unit": "pz"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Crema di avocado",
+          "text": "Inserisci avocado, succo di limone, coriandolo e sale. Emulsiona 10 secondi a velocità 4 e trasferisci in una ciotola.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 2,
+          "title": "Cipolla",
+          "text": "Trita la cipolla rossa 3 secondi a velocità 5. Tienine da parte un terzo a crudo.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 3,
+          "title": "Pollo",
+          "text": "Aggiungi olio, pollo a listarelle e paprika. Rosola 4 minuti a 120 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 4,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Cottura",
+          "text": "Unisci il mais e cuoci 10 minuti a 100 °C, velocità 1, in senso antiorario, fino a cottura completa del pollo.",
+          "mode": "cuoci",
+          "minutes": 10,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Composizione",
+          "text": "Scalda le tortillas in padella 30 secondi per lato e farciscile con pollo, crema di avocado e cipolla cruda.",
+          "mode": "manuale",
+          "minutes": 5,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "carbonara-zucchine",
+      "name": "Carbonara di zucchine",
+      "description": "Variante più leggera della carbonara con pancetta croccante, zucchine e crema d’uovo.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 20,
+      "servings": 2,
+      "difficulty": 2,
+      "cuisine": "Italiana · Lazio",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [
+        "lattosio",
+        "uova",
+        "glutine"
+      ],
+      "goals": [
+        "energia",
+        "varieta"
+      ],
+      "costPerPortionEur": 2.14,
+      "nutritionPerPortion": {
+        "kcal": 625,
+        "protein": 32,
+        "carbs": 68,
+        "fat": 24,
+        "fiber": 5
+      },
+      "ingredients": [
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "id": "uova",
+          "name": "Uova",
+          "quantity": 2,
+          "unit": "pz"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "pancetta",
+          "name": "Pancetta a cubetti",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "zucchine",
+          "name": "Zucchine",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta di semola",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Parmigiano",
+          "text": "Grattugia il Parmigiano 10 secondi a velocità 8.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 8
+        },
+        {
+          "n": 2,
+          "title": "Crema d’uovo",
+          "text": "Aggiungi uova e pepe. Emulsiona 15 secondi a velocità 3 e trasferisci la crema in una ciotola capiente.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 3
+        },
+        {
+          "n": 3,
+          "title": "Pancetta e zucchine",
+          "text": "Inserisci pancetta e zucchine a cubetti. Rosola 8 minuti a 120 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 8,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Pasta",
+          "text": "In parallelo, cuoci la pasta in acqua bollente salata, scolala al dente e conserva un mestolo di acqua di cottura.",
+          "mode": "manuale",
+          "minutes": 10,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 5,
+          "title": "Mantecatura",
+          "text": "Fuori dal fuoco, manteca pasta, zucchine e pancetta con la crema d’uovo, aggiungendo acqua di cottura calda fino a ottenere una salsa liscia.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "salmone-vapore-broccoli-patate",
+      "name": "Salmone al vapore, broccoli e patate",
+      "description": "Patate, poi broccoli e salmone, a vapore nel cestello, con emulsione al limone.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 40,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Nordica · mediterranea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana"
+      ],
+      "allergens": [
+        "pesce"
+      ],
+      "goals": [
+        "muscolo",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 5.52,
+      "nutritionPerPortion": {
+        "kcal": 600,
+        "protein": 38,
+        "carbs": 41,
+        "fat": 31,
+        "fiber": 8
+      },
+      "ingredients": [
+        {
+          "id": "patate",
+          "name": "Patate",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "broccoli",
+          "name": "Broccoli",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "salmone",
+          "name": "Filetto di salmone",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "erba_cipollina",
+          "name": "Erba cipollina",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Patate",
+          "text": "Versa 1000 ml di acqua nel recipiente. Metti nel cestello le patate a cubetti di 2 cm, inseriscilo e chiudi il coperchio con il tappo. Cuoci 20 minuti a temperatura vapore, velocità 1, poi trasferisci le patate in un piatto e coprile.",
+          "mode": "vapore",
+          "minutes": 20,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 2,
+          "title": "Broccoli e salmone",
+          "text": "Metti nel cestello le cimette di broccoli e adagia sopra i filetti di salmone salati. Inseriscilo, chiudi il coperchio con il tappo e cuoci 15 minuti a temperatura vapore, velocità 1.",
+          "mode": "vapore",
+          "minutes": 15,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Emulsione",
+          "text": "Togli il cestello, tienilo coperto e svuota il recipiente. Emulsiona succo di limone, olio, erba cipollina e pepe 15 secondi a velocità 4.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 4,
+          "title": "Servizio",
+          "text": "Servi il salmone con patate e broccoli e condisci con l’emulsione.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "merluzzo-guazzetto-pomodorini",
+      "name": "Merluzzo in guazzetto, pomodorini e olive",
+      "description": "Filetto di merluzzo al vapore servito su un guazzetto di pomodorini, olive e capperi.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 26,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Italiana · Puglia",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana"
+      ],
+      "allergens": [
+        "pesce"
+      ],
+      "goals": [
+        "leggerezza",
+        "muscolo"
+      ],
+      "costPerPortionEur": 5.27,
+      "nutritionPerPortion": {
+        "kcal": 310,
+        "protein": 34,
+        "carbs": 7,
+        "fat": 16,
+        "fiber": 3
+      },
+      "ingredients": [
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "prezzemolo",
+          "name": "Prezzemolo",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "pomodorini",
+          "name": "Pomodorini",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "olive",
+          "name": "Olive taggiasche",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "id": "capperi",
+          "name": "Capperi",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "merluzzo",
+          "name": "Filetto di merluzzo",
+          "quantity": 360,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Trito aromatico",
+          "text": "Trita aglio e prezzemolo 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 2 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 2,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Guazzetto",
+          "text": "Unisci pomodorini a metà, olive e capperi. Cuoci 6 minuti a 100 °C, velocità 1, in senso antiorario, poi versalo in una ciotola e coprilo.",
+          "mode": "cuoci",
+          "minutes": 6,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Merluzzo",
+          "text": "Sciacqua il recipiente e versa 800 ml di acqua. Metti il merluzzo salato nel cestello, inseriscilo e chiudi il coperchio con il tappo. Cuoci 14 minuti a temperatura vapore, velocità 1.",
+          "mode": "vapore",
+          "minutes": 14,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Adagia il merluzzo nei piatti e nappa con il guazzetto.",
+          "mode": "manuale",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "insalata-farro-tonno-pomodorini",
+      "name": "Insalata di fusilli, tonno e ceci",
+      "description": "Piatto unico da portare con sé: fusilli, tonno al naturale, ceci, pomodorini e capperi.",
+      "meals": [
+        "pranzo"
+      ],
+      "timeMinutes": 25,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Mediterranea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana"
+      ],
+      "allergens": [
+        "glutine",
+        "pesce"
+      ],
+      "goals": [
+        "equilibrio",
+        "energia"
+      ],
+      "costPerPortionEur": 2.77,
+      "nutritionPerPortion": {
+        "kcal": 540,
+        "protein": 33,
+        "carbs": 71,
+        "fat": 13,
+        "fiber": 7
+      },
+      "ingredients": [
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta di semola",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "id": "tonno",
+          "name": "Tonno al naturale",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "id": "ceci",
+          "name": "Ceci cotti",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "pomodorini",
+          "name": "Pomodorini",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "capperi",
+          "name": "Capperi",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 0.5,
+          "unit": "pz"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Acqua",
+          "text": "Versa 1000 ml di acqua e il sale nel recipiente. Porta a ebollizione: 8 minuti, 100 °C, velocità 1.",
+          "mode": "cuoci",
+          "minutes": 8,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 2,
+          "title": "Fusilli",
+          "text": "Aggiungi i fusilli dal foro del coperchio. Cuoci 11 minuti a 100 °C, velocità 1, in senso antiorario, poi scola e raffredda sotto l’acqua.",
+          "mode": "cuoci",
+          "minutes": 11,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Composizione",
+          "text": "Unisci tonno sgocciolato, ceci, pomodorini a metà e capperi. Condisci con olio e succo di limone.",
+          "mode": "manuale",
+          "minutes": 4,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "gamberi-zenzero-edamame-basmati",
+      "name": "Gamberi allo zenzero, edamame e riso basmati",
+      "description": "Gamberi saltati con zenzero fresco e salsa di soia, su riso basmati cotto nel cestello.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 33,
+      "servings": 2,
+      "difficulty": 2,
+      "cuisine": "Asiatica · fusion",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana"
+      ],
+      "allergens": [
+        "crostacei",
+        "soia",
+        "glutine",
+        "sesamo"
+      ],
+      "goals": [
+        "muscolo",
+        "varieta"
+      ],
+      "costPerPortionEur": 5.28,
+      "nutritionPerPortion": {
+        "kcal": 590,
+        "protein": 45,
+        "carbs": 67,
+        "fat": 15,
+        "fiber": 6
+      },
+      "ingredients": [
+        {
+          "id": "riso_basmati",
+          "name": "Riso basmati",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "zenzero",
+          "name": "Zenzero fresco",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "gamberi",
+          "name": "Gamberi sgusciati",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "edamame",
+          "name": "Edamame",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "salsa_soia",
+          "name": "Salsa di soia",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "sesamo",
+          "name": "Semi di sesamo",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Riso",
+          "text": "Versa acqua fino alla tacca dei 2,2 L, poi inserisci il cestello con il riso. Cuoci 24 minuti a 100 °C, velocità 4, poi trasferisci il riso in un contenitore caldo.",
+          "mode": "cuoci",
+          "minutes": 24,
+          "temperatureC": 100,
+          "speed": 4
+        },
+        {
+          "n": 2,
+          "title": "Aromi",
+          "text": "Svuota il recipiente. Trita zenzero e aglio 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 3,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 2 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 2,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Gamberi",
+          "text": "Unisci gamberi, edamame e salsa di soia. Cuoci 5 minuti a 100 °C, velocità 1, in senso antiorario, fino a cottura completa dei gamberi.",
+          "mode": "cuoci",
+          "minutes": 5,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Servi sul riso e completa con semi di sesamo tostati.",
+          "mode": "manuale",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "cozze-marinara",
+      "name": "Cozze alla marinara",
+      "description": "Cozze aperte al vapore con pomodorini, aglio e prezzemolo, servite con pane tostato.",
+      "meals": [
+        "cena"
+      ],
+      "timeMinutes": 22,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Italiana · Campania",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana"
+      ],
+      "allergens": [
+        "molluschi",
+        "glutine"
+      ],
+      "goals": [
+        "varieta",
+        "leggerezza"
+      ],
+      "costPerPortionEur": 3.19,
+      "nutritionPerPortion": {
+        "kcal": 380,
+        "protein": 27,
+        "carbs": 33,
+        "fat": 14,
+        "fiber": 4
+      },
+      "ingredients": [
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "prezzemolo",
+          "name": "Prezzemolo",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "id": "pomodorini",
+          "name": "Pomodorini",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "cozze",
+          "name": "Cozze",
+          "quantity": 1500,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "id": "pane",
+          "name": "Pane integrale",
+          "quantity": 200,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Trito aromatico",
+          "text": "Trita aglio e prezzemolo 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 2 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 2,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Sugo",
+          "text": "Unisci i pomodorini e cuoci 4 minuti a 100 °C, velocità 1, in senso antiorario, poi versa il sugo in una padella larga.",
+          "mode": "cuoci",
+          "minutes": 4,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Cozze",
+          "text": "Sciacqua il recipiente e versa 800 ml di acqua. Metti le cozze pulite nel cestello, inseriscilo e chiudi il coperchio con il tappo. Cuoci 10 minuti a temperatura vapore, velocità 1, fino alla completa apertura; scarta quelle rimaste chiuse.",
+          "mode": "vapore",
+          "minutes": 10,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Versa le cozze nella padella con il sugo e scaldale 1 minuto a fuoco vivace. Completa con pepe e servi con il pane tostato.",
+          "mode": "manuale",
+          "minutes": 3,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "spaghetti-pomodorini-basilico",
+      "name": "Spaghetti, pomodorini e basilico",
+      "description": "Sugo rapido di pomodorini, aglio e basilico fresco, mantecato con Parmigiano Reggiano.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 20,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Italiana · Campania",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "glutine",
+        "lattosio"
+      ],
+      "goals": [
+        "energia",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 1.63,
+      "nutritionPerPortion": {
+        "kcal": 480,
+        "protein": 16,
+        "carbs": 70,
+        "fat": 14,
+        "fiber": 5
+      },
+      "ingredients": [
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "pomodorini",
+          "name": "Pomodorini",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta di semola",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "id": "basilico",
+          "name": "Basilico",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Aglio",
+          "text": "Trita l’aglio 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 2 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 2,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Sugo",
+          "text": "Unisci i pomodorini tagliati a metà e il sale. Cuoci 10 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 10,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Pasta",
+          "text": "In parallelo, cuoci gli spaghetti in acqua bollente salata e scolali al dente.",
+          "mode": "manuale",
+          "minutes": 10,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 5,
+          "title": "Mantecatura",
+          "text": "Manteca gli spaghetti con il sugo, il basilico spezzato e il Parmigiano grattugiato.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "pasta-zucchine-ricotta-limone",
+      "name": "Pasta, zucchine, ricotta e limone",
+      "description": "Condimento cremoso di ricotta e scorza di limone, con zucchine saltate e menta.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 18,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Italiana · Campania",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "lattosio",
+        "glutine"
+      ],
+      "goals": [
+        "energia",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 1.78,
+      "nutritionPerPortion": {
+        "kcal": 560,
+        "protein": 23,
+        "carbs": 72,
+        "fat": 20,
+        "fiber": 5
+      },
+      "ingredients": [
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "zucchine",
+          "name": "Zucchine",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "ricotta",
+          "name": "Ricotta",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 0.5,
+          "unit": "pz"
+        },
+        {
+          "id": "menta",
+          "name": "Menta",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta di semola",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Aglio",
+          "text": "Trita l’aglio 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Zucchine",
+          "text": "Aggiungi olio, zucchine a rondelle sottili e sale. Cuoci 8 minuti a 110 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 8,
+          "temperatureC": 110,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Crema",
+          "text": "Aggiungi ricotta, scorza e succo di limone, menta e Parmigiano. Mescola 20 secondi a velocità 2, in senso antiorario.",
+          "mode": "mescola",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 2
+        },
+        {
+          "n": 4,
+          "title": "Pasta",
+          "text": "In parallelo, cuoci la pasta in acqua bollente salata, scolala al dente e mantecala con il condimento.",
+          "mode": "manuale",
+          "minutes": 10,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "risotto-zucca-rosmarino",
+      "name": "Risotto alla zucca e rosmarino",
+      "description": "Carnaroli mantecato con zucca, burro e Parmigiano Reggiano, senza mescolare a mano.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 35,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Italiana · Lombardia",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "lattosio",
+        "sedano"
+      ],
+      "goals": [
+        "energia",
+        "varieta"
+      ],
+      "costPerPortionEur": 1.46,
+      "nutritionPerPortion": {
+        "kcal": 450,
+        "protein": 11,
+        "carbs": 71,
+        "fat": 13,
+        "fiber": 3
+      },
+      "ingredients": [
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "rosmarino",
+          "name": "Rosmarino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "zucca",
+          "name": "Zucca",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "riso",
+          "name": "Riso Carnaroli",
+          "quantity": 320,
+          "unit": "g"
+        },
+        {
+          "id": "brodo_vegetale",
+          "name": "Brodo vegetale",
+          "quantity": 950,
+          "unit": "ml"
+        },
+        {
+          "id": "burro",
+          "name": "Burro",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Parmigiano",
+          "text": "Grattugia il Parmigiano 10 secondi a velocità 8 e trasferiscilo in una ciotola.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 8
+        },
+        {
+          "n": 2,
+          "title": "Trito",
+          "text": "Trita cipolla e rosmarino 4 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 3,
+          "title": "Zucca",
+          "text": "Aggiungi l’olio e la zucca a cubetti. Rosola 4 minuti a 120 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 4,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Tostatura",
+          "text": "Unisci il riso e tosta 2 minuti a 120 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 2,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Cottura",
+          "text": "Versa il brodo caldo e cuoci 16 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 16,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 6,
+          "title": "Mantecatura",
+          "text": "Aggiungi burro, Parmigiano e sale. Manteca 1 minuto a velocità 1, in senso antiorario, e lascia riposare 2 minuti.",
+          "mode": "mescola",
+          "minutes": 3,
+          "temperatureC": null,
+          "speed": 1
+        }
+      ]
+    },
+    {
+      "id": "uova-in-purgatorio",
+      "name": "Uova in purgatorio con peperoni",
+      "description": "Uova cotte in un sugo di pomodoro e peperoni alla paprika, con pane integrale tostato.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 25,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Italiana · Campania",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "uova",
+        "glutine"
+      ],
+      "goals": [
+        "equilibrio",
+        "varieta"
+      ],
+      "costPerPortionEur": 2.12,
+      "nutritionPerPortion": {
+        "kcal": 440,
+        "protein": 22,
+        "carbs": 40,
+        "fat": 20,
+        "fiber": 8
+      },
+      "ingredients": [
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "id": "peperoni",
+          "name": "Peperoni",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "paprika",
+          "name": "Paprika dolce",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "passata",
+          "name": "Passata di pomodoro",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "uova",
+          "name": "Uova",
+          "quantity": 4,
+          "unit": "pz"
+        },
+        {
+          "id": "prezzemolo",
+          "name": "Prezzemolo",
+          "quantity": 6,
+          "unit": "g"
+        },
+        {
+          "id": "pane",
+          "name": "Pane integrale",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Verdure",
+          "text": "Trita cipolla e peperoni 4 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi olio e paprika. Rosola 4 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 4,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Sugo",
+          "text": "Unisci passata e sale. Cuoci 10 minuti a 100 °C, velocità 1.",
+          "mode": "cuoci",
+          "minutes": 10,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Uova",
+          "text": "Trasferisci il sugo in una padella, crea quattro incavi e rompi le uova. Copri e cuoci 6 minuti a fuoco medio, finché l’albume è completamente rappreso.",
+          "mode": "manuale",
+          "minutes": 6,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Completa con prezzemolo e servi con pane integrale tostato.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "polenta-funghi",
+      "name": "Polenta morbida ai funghi",
+      "description": "Polenta cremosa cotta senza mescolare, con funghi trifolati all’aglio e prezzemolo.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 42,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Italiana · Veneto",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "sedano",
+        "lattosio"
+      ],
+      "goals": [
+        "energia",
+        "varieta"
+      ],
+      "costPerPortionEur": 1.79,
+      "nutritionPerPortion": {
+        "kcal": 380,
+        "protein": 11,
+        "carbs": 52,
+        "fat": 14,
+        "fiber": 4
+      },
+      "ingredients": [
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "prezzemolo",
+          "name": "Prezzemolo",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "id": "funghi",
+          "name": "Funghi champignon",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "brodo_vegetale",
+          "name": "Brodo vegetale",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "polenta",
+          "name": "Farina di mais",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "id": "burro",
+          "name": "Burro",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 40,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Trito aromatico",
+          "text": "Trita aglio e prezzemolo 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Funghi",
+          "text": "Aggiungi olio e funghi a fettine. Cuoci 10 minuti a 120 °C, velocità 1, in senso antiorario, senza coperchio. Trasferisci e tieni in caldo.",
+          "mode": "rosola",
+          "minutes": 10,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Brodo",
+          "text": "Versa il brodo e il sale nel recipiente. Porta a 100 °C, velocità 1: 8 minuti.",
+          "mode": "cuoci",
+          "minutes": 8,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Polenta",
+          "text": "Aggiungi la farina di mais a pioggia dal foro del coperchio con le lame in movimento. Cuoci 20 minuti a 100 °C, velocità 2, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 20,
+          "temperatureC": 100,
+          "speed": 2
+        },
+        {
+          "n": 5,
+          "title": "Mantecatura",
+          "text": "Aggiungi burro e Parmigiano grattugiato. Mescola 30 secondi a velocità 3 e servi con i funghi.",
+          "mode": "mescola",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 3
+        }
+      ]
+    },
+    {
+      "id": "insalata-quinoa-feta-cetrioli",
+      "name": "Insalata di quinoa, feta e cetrioli",
+      "description": "Insalata fresca da portare al lavoro: quinoa, feta, cetrioli, pomodorini, olive e menta.",
+      "meals": [
+        "pranzo"
+      ],
+      "timeMinutes": 30,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Greca · mediterranea",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana"
+      ],
+      "allergens": [
+        "lattosio"
+      ],
+      "goals": [
+        "leggerezza",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 3.22,
+      "nutritionPerPortion": {
+        "kcal": 550,
+        "protein": 18,
+        "carbs": 56,
+        "fat": 28,
+        "fiber": 7
+      },
+      "ingredients": [
+        {
+          "id": "quinoa",
+          "name": "Quinoa",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "cetrioli",
+          "name": "Cetriolo",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "pomodorini",
+          "name": "Pomodorini",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "cipolla_rossa",
+          "name": "Cipolla rossa",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "id": "olive",
+          "name": "Olive taggiasche",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "feta",
+          "name": "Feta",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "menta",
+          "name": "Menta",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 0.5,
+          "unit": "pz"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Quinoa",
+          "text": "Versa acqua e sale fino alla tacca dei 2,2 L, poi inserisci il cestello con la quinoa sciacquata. Cuoci 25 minuti a 100 °C, velocità 4, poi stendila a raffreddare.",
+          "mode": "cuoci",
+          "minutes": 25,
+          "temperatureC": 100,
+          "speed": 4
+        },
+        {
+          "n": 2,
+          "title": "Composizione",
+          "text": "Taglia cetrioli, pomodorini e cipolla rossa. Unisci alla quinoa con olive, feta a cubetti e menta; condisci con olio e succo di limone.",
+          "mode": "manuale",
+          "minutes": 5,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "pasta-e-ceci-rosmarino",
+      "name": "Pasta e ceci al rosmarino",
+      "description": "Minestra densa della tradizione romana, con ceci parzialmente frullati e rosmarino.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 25,
+      "servings": 4,
+      "difficulty": 1,
+      "cuisine": "Italiana · Lazio",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "sedano",
+        "glutine"
+      ],
+      "goals": [
+        "energia",
+        "digestione",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 1.11,
+      "nutritionPerPortion": {
+        "kcal": 410,
+        "protein": 14,
+        "carbs": 58,
+        "fat": 12,
+        "fiber": 10
+      },
+      "ingredients": [
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "rosmarino",
+          "name": "Rosmarino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "id": "ceci",
+          "name": "Ceci cotti",
+          "quantity": 480,
+          "unit": "g"
+        },
+        {
+          "id": "passata",
+          "name": "Passata di pomodoro",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "brodo_vegetale",
+          "name": "Brodo vegetale",
+          "quantity": 900,
+          "unit": "ml"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta di semola",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Aromi",
+          "text": "Trita aglio e aghi di rosmarino 3 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 2 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 2,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Base",
+          "text": "Unisci ceci, passata e brodo. Cuoci 8 minuti a 100 °C, velocità 1.",
+          "mode": "cuoci",
+          "minutes": 8,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Cremosità",
+          "text": "Frulla 5 secondi a velocità 5 per rendere la base parzialmente cremosa.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 5,
+          "title": "Pasta",
+          "text": "Aggiungi la pasta corta e il sale. Cuoci 10 minuti a 100 °C, velocità 1, in senso antiorario. Completa con pepe.",
+          "mode": "cuoci",
+          "minutes": 10,
+          "temperatureC": 100,
+          "speed": 1
+        }
+      ]
+    },
+    {
+      "id": "vellutata-lenticchie-carote",
+      "name": "Vellutata di lenticchie rosse e carote",
+      "description": "Crema speziata al cumino e latte di cocco, con lenticchie rosse e carote.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 30,
+      "servings": 4,
+      "difficulty": 1,
+      "cuisine": "Mediorientale",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "sedano"
+      ],
+      "goals": [
+        "leggerezza",
+        "digestione",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 1.2,
+      "nutritionPerPortion": {
+        "kcal": 320,
+        "protein": 13,
+        "carbs": 40,
+        "fat": 11,
+        "fiber": 8
+      },
+      "ingredients": [
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "carote",
+          "name": "Carote",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "cumino",
+          "name": "Cumino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "lenticchie",
+          "name": "Lenticchie rosse",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "brodo_vegetale",
+          "name": "Brodo vegetale",
+          "quantity": 900,
+          "unit": "ml"
+        },
+        {
+          "id": "latte_cocco",
+          "name": "Latte di cocco",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "coriandolo",
+          "name": "Coriandolo",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Verdure",
+          "text": "Trita cipolla e carote 5 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi olio e cumino. Rosola 3 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 3,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Cottura",
+          "text": "Unisci le lenticchie sciacquate e il brodo. Cuoci 20 minuti a 100 °C, velocità 1.",
+          "mode": "cuoci",
+          "minutes": 20,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Vellutata",
+          "text": "Aggiungi latte di cocco e sale. Frulla 1 minuto aumentando gradualmente da velocità 5 a 8.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 8
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Servi con coriandolo fresco.",
+          "mode": "manuale",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "pasta-integrale-pesto-cavolo-nero",
+      "name": "Pasta integrale al pesto di cavolo nero",
+      "description": "Pesto vegetale di cavolo nero al vapore, noci e aglio, senza formaggi.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 22,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Italiana · Toscana",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "frutta_a_guscio",
+        "glutine"
+      ],
+      "goals": [
+        "energia",
+        "digestione"
+      ],
+      "costPerPortionEur": 1.32,
+      "nutritionPerPortion": {
+        "kcal": 580,
+        "protein": 17,
+        "carbs": 64,
+        "fat": 28,
+        "fiber": 11
+      },
+      "ingredients": [
+        {
+          "id": "cavolo_nero",
+          "name": "Cavolo nero",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "noci",
+          "name": "Noci",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 0.5,
+          "unit": "pz"
+        },
+        {
+          "id": "pasta_integrale",
+          "name": "Pasta integrale",
+          "quantity": 180,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Cavolo nero",
+          "text": "Versa 800 ml di acqua nel recipiente. Metti nel cestello il cavolo nero senza coste, inseriscilo e chiudi il coperchio con il tappo. Cuoci 10 minuti a temperatura vapore, velocità 1.",
+          "mode": "vapore",
+          "minutes": 10,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 2,
+          "title": "Noci e aglio",
+          "text": "Togli il cestello e svuota il recipiente. Trita noci e aglio 5 secondi a velocità 7.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 7
+        },
+        {
+          "n": 3,
+          "title": "Pesto",
+          "text": "Aggiungi il cavolo nero, olio, sale e succo di limone. Emulsiona 30 secondi a velocità 4.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 4,
+          "title": "Pasta",
+          "text": "Cuoci la pasta integrale in acqua bollente salata, scolala al dente e condiscila con il pesto, allungando con poca acqua di cottura.",
+          "mode": "manuale",
+          "minutes": 10,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "bowl-cous-cous-ceci-tahina",
+      "name": "Bowl di cous cous, ceci e verdure al vapore",
+      "description": "Cous cous, ceci speziati, carote e zucchine al vapore con salsa tahina al limone.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 22,
+      "servings": 2,
+      "difficulty": 1,
+      "cuisine": "Mediorientale",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "sesamo",
+        "glutine"
+      ],
+      "goals": [
+        "energia",
+        "digestione",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 1.96,
+      "nutritionPerPortion": {
+        "kcal": 600,
+        "protein": 21,
+        "carbs": 85,
+        "fat": 19,
+        "fiber": 14
+      },
+      "ingredients": [
+        {
+          "id": "tahina",
+          "name": "Tahina",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "id": "limone",
+          "name": "Limone",
+          "quantity": 1,
+          "unit": "pz"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "id": "carote",
+          "name": "Carote",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "zucchine",
+          "name": "Zucchine",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "ceci",
+          "name": "Ceci cotti",
+          "quantity": 240,
+          "unit": "g"
+        },
+        {
+          "id": "cumino",
+          "name": "Cumino",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "id": "cous_cous",
+          "name": "Cous cous",
+          "quantity": 140,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "id": "prezzemolo",
+          "name": "Prezzemolo",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Salsa tahina",
+          "text": "Emulsiona tahina, succo di limone, 40 ml di acqua e sale 20 secondi a velocità 4. Trasferisci in una ciotola.",
+          "mode": "emulsiona",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 4
+        },
+        {
+          "n": 2,
+          "title": "Verdure e ceci",
+          "text": "Sciacqua il recipiente e versa 800 ml di acqua. Metti nel cestello carote a bastoncini, zucchine a rondelle e ceci con il cumino, inseriscilo e chiudi il coperchio con il tappo. Cuoci 14 minuti a temperatura vapore, velocità 1.",
+          "mode": "vapore",
+          "minutes": 14,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Cous cous",
+          "text": "Togli il cestello e versa 160 ml dell’acqua calda del recipiente sul cous cous con l’olio, copri e lascia riposare 5 minuti.",
+          "mode": "manuale",
+          "minutes": 5,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 4,
+          "title": "Composizione",
+          "text": "Sgrana il cous cous, componi le bowl e completa con salsa tahina e prezzemolo.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "curry-tofu-broccoli-spinaci",
+      "name": "Curry di tofu, broccoli e spinaci",
+      "description": "Tofu e verdure in salsa di cocco, curry e zenzero, con riso basmati cotto nel cestello.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 42,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Thailandese · rivisitata",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "soia"
+      ],
+      "goals": [
+        "energia",
+        "varieta"
+      ],
+      "costPerPortionEur": 2.95,
+      "nutritionPerPortion": {
+        "kcal": 620,
+        "protein": 25,
+        "carbs": 69,
+        "fat": 27,
+        "fiber": 7
+      },
+      "ingredients": [
+        {
+          "id": "riso_basmati",
+          "name": "Riso basmati",
+          "quantity": 280,
+          "unit": "g"
+        },
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "zenzero",
+          "name": "Zenzero fresco",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "id": "aglio",
+          "name": "Aglio",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "id": "curry",
+          "name": "Curry in polvere",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "id": "broccoli",
+          "name": "Broccoli",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "id": "peperoni",
+          "name": "Peperoni",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "tofu",
+          "name": "Tofu",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "latte_cocco",
+          "name": "Latte di cocco",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "spinaci",
+          "name": "Spinaci freschi",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "coriandolo",
+          "name": "Coriandolo",
+          "quantity": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Riso",
+          "text": "Versa acqua fino alla tacca dei 2,2 L, poi inserisci il cestello con il riso. Cuoci 24 minuti a 100 °C, velocità 4, poi trasferisci il riso in un contenitore caldo.",
+          "mode": "cuoci",
+          "minutes": 24,
+          "temperatureC": 100,
+          "speed": 4
+        },
+        {
+          "n": 2,
+          "title": "Aromi",
+          "text": "Svuota il recipiente. Trita cipolla, zenzero e aglio 4 secondi a velocità 6.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 6
+        },
+        {
+          "n": 3,
+          "title": "Rosolatura",
+          "text": "Aggiungi olio e curry. Rosola 3 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 3,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Curry",
+          "text": "Unisci broccoli a cimette, peperoni a falde, tofu a cubetti, latte di cocco e sale. Cuoci 12 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 12,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Spinaci",
+          "text": "Aggiungi gli spinaci e cuoci 2 minuti a 100 °C, velocità 1, in senso antiorario. Servi con riso e coriandolo.",
+          "mode": "cuoci",
+          "minutes": 2,
+          "temperatureC": 100,
+          "speed": 1
+        }
+      ]
+    },
+    {
+      "id": "minestrone-orzo",
+      "name": "Minestrone di verdure con orzo",
+      "description": "Verdure di stagione, cannellini e orzo perlato: un pasto completo da preparare in anticipo.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 45,
+      "servings": 4,
+      "difficulty": 1,
+      "cuisine": "Italiana · Liguria",
+      "diets": [
+        "onnivora",
+        "pescetariana",
+        "flexitariana",
+        "vegetariana",
+        "vegana"
+      ],
+      "allergens": [
+        "sedano",
+        "glutine"
+      ],
+      "goals": [
+        "leggerezza",
+        "digestione",
+        "equilibrio"
+      ],
+      "costPerPortionEur": 1.34,
+      "nutritionPerPortion": {
+        "kcal": 340,
+        "protein": 11,
+        "carbs": 55,
+        "fat": 8,
+        "fiber": 11
+      },
+      "ingredients": [
+        {
+          "id": "porri",
+          "name": "Porro",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "id": "carote",
+          "name": "Carote",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "id": "sedano",
+          "name": "Sedano",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "id": "patate",
+          "name": "Patate",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "zucchine",
+          "name": "Zucchine",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "id": "fagioli",
+          "name": "Fagioli cannellini",
+          "quantity": 240,
+          "unit": "g"
+        },
+        {
+          "id": "brodo_vegetale",
+          "name": "Brodo vegetale",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "id": "orzo",
+          "name": "Orzo perlato",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "id": "basilico",
+          "name": "Basilico",
+          "quantity": 6,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Trito",
+          "text": "Trita porro, carote e sedano 5 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 4 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 4,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Verdure",
+          "text": "Unisci patate e zucchine a cubetti, cannellini e brodo. Cuoci 15 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 15,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Orzo",
+          "text": "Aggiungi l’orzo e il sale. Cuoci 20 minuti a 100 °C, velocità 1, in senso antiorario.",
+          "mode": "cuoci",
+          "minutes": 20,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Servizio",
+          "text": "Lascia riposare 3 minuti e servi con basilico fresco e un filo d’olio.",
+          "mode": "manuale",
+          "minutes": 3,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    },
+    {
+      "id": "pasta-ragu",
+      "name": "Pasta al ragù",
+      "description": "Soffritto di cipolla, carote e sedano, macinato di manzo e passata cotti 40 minuti.",
+      "meals": [
+        "pranzo",
+        "cena"
+      ],
+      "timeMinutes": 65,
+      "servings": 4,
+      "difficulty": 2,
+      "cuisine": "Italiana · Emilia-Romagna",
+      "diets": [
+        "onnivora",
+        "flexitariana"
+      ],
+      "allergens": [
+        "sedano",
+        "lattosio",
+        "glutine"
+      ],
+      "goals": [
+        "muscolo",
+        "energia"
+      ],
+      "costPerPortionEur": 2.26,
+      "nutritionPerPortion": {
+        "kcal": 660,
+        "protein": 34,
+        "carbs": 74,
+        "fat": 26,
+        "fiber": 5
+      },
+      "ingredients": [
+        {
+          "id": "cipolla",
+          "name": "Cipolla",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "carote",
+          "name": "Carote",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "id": "sedano",
+          "name": "Sedano",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "id": "olio_evo",
+          "name": "Olio extravergine",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "id": "manzo_macinato",
+          "name": "Macinato di manzo",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "id": "passata",
+          "name": "Passata di pomodoro",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "id": "latte",
+          "name": "Latte parzialmente scremato",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "id": "sale",
+          "name": "Sale marino",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "id": "pepe",
+          "name": "Pepe nero",
+          "quantity": 1,
+          "unit": "g"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta di semola",
+          "quantity": 320,
+          "unit": "g"
+        },
+        {
+          "id": "parmigiano",
+          "name": "Parmigiano Reggiano",
+          "quantity": 40,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "title": "Trito",
+          "text": "Trita cipolla, carote e sedano 5 secondi a velocità 5.",
+          "mode": "trita",
+          "minutes": 1,
+          "temperatureC": null,
+          "speed": 5
+        },
+        {
+          "n": 2,
+          "title": "Rosolatura",
+          "text": "Aggiungi l’olio e rosola 5 minuti a 120 °C, velocità 1.",
+          "mode": "rosola",
+          "minutes": 5,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 3,
+          "title": "Carne",
+          "text": "Unisci il macinato e rosola 6 minuti a 120 °C, velocità 1, in senso antiorario.",
+          "mode": "rosola",
+          "minutes": 6,
+          "temperatureC": 120,
+          "speed": 1
+        },
+        {
+          "n": 4,
+          "title": "Ragù",
+          "text": "Aggiungi passata, latte, sale e pepe. Cuoci 40 minuti a 100 °C, velocità 1, in senso antiorario, senza coperchio, perché il sugo si restringa.",
+          "mode": "cuoci",
+          "minutes": 40,
+          "temperatureC": 100,
+          "speed": 1
+        },
+        {
+          "n": 5,
+          "title": "Pasta",
+          "text": "In parallelo, cuoci la pasta in acqua bollente salata e scolala al dente.",
+          "mode": "manuale",
+          "minutes": 11,
+          "temperatureC": null,
+          "speed": null
+        },
+        {
+          "n": 6,
+          "title": "Servizio",
+          "text": "Condisci la pasta con il ragù e completa con Parmigiano grattugiato.",
+          "mode": "manuale",
+          "minutes": 2,
+          "temperatureC": null,
+          "speed": null
+        }
+      ]
+    }
+  ]
+}

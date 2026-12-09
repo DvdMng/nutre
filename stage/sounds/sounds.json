@@ -1,0 +1,198 @@
+{
+ "note": "Foley under the gesture inserts of the big screen. Every source is CC0 1.0 on Freesound, checked on its page on 7 December 2026; cut, mixed and levelled for NUTRÉ. at_s is the second of the insert at which the sound starts; \"land\" means where the stream of the pour reaches the vessel.",
+ "sounds": [
+  {
+   "gesture": "tappo-via",
+   "file": "sounds/tappo-via.m4a",
+   "at_s": 0.7,
+   "sources": [
+    {
+     "title": "Tea Pot Lid; Opening.wav",
+     "author": "Shamewap",
+     "url": "https://freesound.org/people/Shamewap/sounds/389685/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "tappo-giu",
+   "file": "sounds/tappo-giu.m4a",
+   "at_s": 1.9,
+   "sources": [
+    {
+     "title": "Clsoing pot lid.wav",
+     "author": "akennedybrewer",
+     "url": "https://freesound.org/people/akennedybrewer/sounds/389172/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "coperchio-via",
+   "file": "sounds/coperchio-via.m4a",
+   "at_s": 0.6,
+   "sources": [
+    {
+     "title": "Magnetic latch cupboard door",
+     "author": "wlabarron",
+     "url": "https://freesound.org/people/wlabarron/sounds/509112/",
+     "license": "CC0 1.0"
+    },
+    {
+     "title": "Huge Stainless Steel Cooking Pot Open Close",
+     "author": "qubodup",
+     "url": "https://freesound.org/people/qubodup/sounds/859338/",
+     "license": "CC0 1.0"
+    },
+    {
+     "title": "Steam/hiss",
+     "author": "wubitog",
+     "url": "https://freesound.org/people/wubitog/sounds/234782/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "coperchio-giu",
+   "file": "sounds/coperchio-giu.m4a",
+   "at_s": 1.9,
+   "sources": [
+    {
+     "title": "Huge Stainless Steel Cooking Pot Open Close",
+     "author": "qubodup",
+     "url": "https://freesound.org/people/qubodup/sounds/859338/",
+     "license": "CC0 1.0"
+    },
+    {
+     "title": "Magnetic latch cupboard door",
+     "author": "wlabarron",
+     "url": "https://freesound.org/people/wlabarron/sounds/509112/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "cestello-fuori",
+   "file": "sounds/cestello-fuori.m4a",
+   "at_s": 0.7,
+   "sources": [
+    {
+     "title": "kitchen restaurant fries deep fryer basket pickup put down clack metal.flac",
+     "author": "kyles",
+     "url": "https://freesound.org/people/kyles/sounds/637625/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "cestello-dentro",
+   "file": "sounds/cestello-dentro.m4a",
+   "at_s": 1.8,
+   "sources": [
+    {
+     "title": "kitchen restaurant fries deep fryer basket pickup put down clack metal.flac",
+     "author": "kyles",
+     "url": "https://freesound.org/people/kyles/sounds/637625/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "recipiente-giu",
+   "file": "sounds/recipiente-giu.m4a",
+   "at_s": 1.8,
+   "sources": [
+    {
+     "title": "Tea pot set down.mp3",
+     "author": "TheHiraHira",
+     "url": "https://freesound.org/people/TheHiraHira/sounds/460243/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "versa-acqua",
+   "file": "sounds/versa-acqua.m4a",
+   "at_s": "land",
+   "sources": [
+    {
+     "title": "Pouring Water Into Metal Pot or Kettle",
+     "author": "ahriik",
+     "url": "https://freesound.org/people/ahriik/sounds/585516/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "versa-latte",
+   "file": "sounds/versa-latte.m4a",
+   "at_s": "land",
+   "sources": [
+    {
+     "title": "pouring milk in to metal jug.wav",
+     "author": "greatsoundstube",
+     "url": "https://freesound.org/people/greatsoundstube/sounds/628846/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "versa-olio",
+   "file": "sounds/versa-olio.m4a",
+   "at_s": "land",
+   "sources": [
+    {
+     "title": "Pouring Milk (Slow)",
+     "author": "sokworks",
+     "url": "https://freesound.org/people/sokworks/sounds/868495/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "versa-riso",
+   "file": "sounds/versa-riso.m4a",
+   "at_s": "land",
+   "sources": [
+    {
+     "title": "pouring rice variation_mixdown",
+     "author": "hello_world+123",
+     "url": "https://freesound.org/people/hello_world+123/sounds/764991/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "versa-dadini",
+   "file": "sounds/versa-dadini.m4a",
+   "at_s": "land",
+   "sources": [
+    {
+     "title": "cutting_board_02.wav",
+     "author": "allanox",
+     "url": "https://freesound.org/people/allanox/sounds/444308/",
+     "license": "CC0 1.0"
+    },
+    {
+     "title": "Food falling into a pot",
+     "author": "Luisa_Sanchez",
+     "url": "https://freesound.org/people/Luisa_Sanchez/sounds/813429/",
+     "license": "CC0 1.0"
+    }
+   ]
+  },
+  {
+   "gesture": "versa-farina",
+   "file": "sounds/versa-farina.m4a",
+   "at_s": "land",
+   "sources": [
+    {
+     "title": "Pouring sugar into coffee_02.WAV",
+     "author": "Leandri140029",
+     "url": "https://freesound.org/people/Leandri140029/sounds/437567/",
+     "license": "CC0 1.0"
+    }
+   ]
+  }
+ ]
+}

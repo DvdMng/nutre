@@ -1,0 +1,95 @@
+{
+  "size_px": [
+    1200,
+    2700
+  ],
+  "covers": "area attiva intera del display, 107,7 × 242,3 mm",
+  "color": "sRGB, vista Standard, senza vetro né riflessi",
+  "moment": "metà del gesto, nel flusso di #/cook con le mani automatiche, 2 porzioni; versa-olio a 4 porzioni, perché fino a 15 g un ingrediente entra col cucchiaio e a 2 porzioni l'olio è 9 g. Per lo stesso motivo tappo-via e tappo-giu sono sul brodo della fase 5. coperchio-giu, tappo-giu e landing-risotto-2 a tempo reale, gli altri con i programmi a ×60 e il segno di velocità nascosto. L'orologio è quello della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28. Ogni corsa parte da un profilo nuovo, quindi la sera comincia alle 19:28 quando si apre la pagina e la ricetta parte subito; clock_source dice il conto. Sotto il testo della fase c'è l'elenco delle fasi: quella in corso con i suoi ingredienti (grammi letti dalla base, oppure il bersaglio finché non sono pesati), le altre con il tempo del programma e, se c'è spazio, con i loro ingredienti. Una fase conclusa dice Fatta, come nell'app",
+  "frames": {
+    "tappo-via": {
+      "file": "tappo-via.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 5 di 6, Cottura: pesata del brodo vegetale, 0 g di 478; scala da 0 a 478 ± 24 g, dose circa 470 ml. Il tappo si toglie qui: a 2 porzioni l'olio della fase 3 (9 g) entra col cucchiaio",
+      "clock": "19:35",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 1 min 8 s di tempo reale, più 6 min 11 s che i programmi a ×60 hanno saltato: 19:35:18."
+    },
+    "tappo-giu": {
+      "file": "tappo-giu.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 5 di 6, Cottura: cottura appena partita, 15:48, 100 °C, velocità 1 antioraria; il brodo appena versato ha portato il fondo a 74 °C e la traccia risale verso 100 °C, 470 g di brodo vegetale",
+      "clock": "19:35",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 1 min 25 s di tempo reale, più 6 min 22 s che i programmi a ×60 hanno saltato: 19:35:46."
+    },
+    "coperchio-via": {
+      "file": "coperchio-via.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 1 di 6, Parmigiano: Versa in una ciotola; 25 g nel recipiente a 19 °C, lame e riscaldamento fermi, coperchio aperto",
+      "clock": "19:28",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 14 s di tempo reale, più 11 s che i programmi a ×60 hanno saltato: 19:28:24."
+    },
+    "coperchio-giu": {
+      "file": "coperchio-giu.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 2 di 6, Trito: in corso, 0:03, senza calore (ora 19 °C), velocità 5 oraria, coperchio bloccato, 41 g nel recipiente (cipolla 40 g, rosmarino 1 g)",
+      "clock": "19:28",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 50 s di tempo reale: 19:28:50."
+    },
+    "cestello-dentro": {
+      "file": "cestello-dentro.png",
+      "recipe": "Salmone al vapore, broccoli e patate",
+      "screen": "Fase 1 di 4, Patate: 0 g di 400 nel cestello; scala da 0 a 400 ± 20 g, acqua 978 g già nel recipiente",
+      "clock": "19:28",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 42 s di tempo reale: 19:28:41."
+    },
+    "cestello-fuori": {
+      "file": "cestello-fuori.png",
+      "recipe": "Salmone al vapore, broccoli e patate",
+      "screen": "Fase 1 di 4: Svuota il cestello; 391 g nel cestello, 693 g nel recipiente, coperchio aperto, avviso sulla parete calda",
+      "clock": "19:49",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 1 min 22 s di tempo reale, più 19 min 41 s che i programmi a ×60 hanno saltato: 19:49:03."
+    },
+    "recipiente-su": {
+      "file": "recipiente-su.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 1 di 6, Parmigiano: Versa in una ciotola; sollevato con 25 g, ultima lettura 19 °C, riscaldamento spento",
+      "clock": "19:28",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 18 s di tempo reale, più 11 s che i programmi a ×60 hanno saltato: 19:28:28."
+    },
+    "recipiente-giu": {
+      "file": "recipiente-giu.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 2 di 6, Trito: cipolla, 0 g di 40; scala da 0 a 40 ± 3 g; Parmigiano fatta",
+      "clock": "19:28",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 25 s di tempo reale, più 11 s che i programmi a ×60 hanno saltato: 19:28:35."
+    },
+    "versa-acqua": {
+      "file": "versa-acqua.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 5 di 6, Cottura: brodo vegetale, 66 g di 478 a metà gesto, 65 g/s, dose circa 470 ml",
+      "clock": "19:35",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 1 min 12 s di tempo reale, più 6 min 11 s che i programmi a ×60 hanno saltato: 19:35:22."
+    },
+    "versa-olio": {
+      "file": "versa-olio.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 3 di 6, Zucca, 4 porzioni: olio extravergine, 10 g di 18 a metà gesto, 8 g/s, dose circa 20 ml. A 4 porzioni perché fino a 15 g l'olio entra col cucchiaio; i tempi dei programmi non cambiano con le porzioni",
+      "clock": "19:29",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 52 s di tempo reale, più 16 s che i programmi a ×60 hanno saltato: 19:29:07."
+    },
+    "versa-latte": {
+      "file": "versa-latte.png",
+      "recipe": "Pancake di avena e banana",
+      "screen": "Fase 2 di 4, Pastella: latte parzialmente scremato, 54 g di 123 a metà gesto, 38 g/s, dose circa 120 ml",
+      "clock": "19:29",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 42 s di tempo reale, più 21 s che i programmi a ×60 hanno saltato: 19:29:02."
+    },
+    "landing-risotto-2": {
+      "file": "landing-risotto-2.png",
+      "recipe": "Risotto alla zucca e rosmarino",
+      "screen": "Fase 3 di 6, Zucca, 2 porzioni: rosolatura a 120 °C, velocità 1 antioraria, 3:24 alla fine della fase; fondo a 100 °C, la traccia sale verso 120 °C (olio 9 g, zucca 196 g). Tempo reale, NUTRÉ AI sincronizzata",
+      "clock": "19:29",
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 1 min 33 s di tempo reale: 19:29:33."
+    }
+  }
+}

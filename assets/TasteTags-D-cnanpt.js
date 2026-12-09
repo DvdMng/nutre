@@ -1,0 +1,1 @@
+var e=[`Lo rifarei`,`Da insaporire`,`Troppo lungo`,`Porzione abbondante`,`Adatto alla famiglia`];export{e as t};
