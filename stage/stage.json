@@ -1,724 +1,771 @@
 {
-  "image": {
-    "width": 2560,
-    "height": 1600
-  },
-  "pixel_convention": "x right, y down, origin at the top-left corner of the top-left pixel; pixel centres at +0.5",
-  "camera": {
-    "azimuth": -25.0,
-    "elevation": 17.0,
-    "distance": 2.8,
-    "lens_mm": 100.0,
-    "sensor_mm": 36.0,
-    "fstop": 8.0,
-    "focus_distance": 2.8,
-    "target": [
-      0.0,
-      0.0,
-      0.15
-    ],
-    "location": [
-      -1.13163,
-      -2.42678,
-      0.96864
-    ]
-  },
-  "active_area_mm": [
-    107.7,
-    172.3
+ "image": {
+  "width": 2560,
+  "height": 1600
+ },
+ "pixel_convention": "x right, y down, origin at the top-left corner of the top-left pixel; pixel centres at +0.5",
+ "camera": {
+  "azimuth": -25.0,
+  "elevation": 17.0,
+  "distance": 2.8,
+  "lens_mm": 100.0,
+  "sensor_mm": 36.0,
+  "fstop": 8.0,
+  "focus_distance": 2.8,
+  "target": [
+   0.0,
+   0.0,
+   0.15
   ],
-  "active_area_px": {
-    "tl": [
-      822.561,
-      466.918
-    ],
-    "tr": [
-      1076.617,
-      438.406
-    ],
-    "br": [
-      1121.906,
-      870.552
-    ],
-    "bl": [
-      869.725,
-      905.7
-    ]
-  },
-  "active_area_pct": {
-    "tl": [
-      32.1313,
-      29.1824
-    ],
-    "tr": [
-      42.0554,
-      27.4004
-    ],
-    "br": [
-      43.8245,
-      54.4095
-    ],
-    "bl": [
-      33.9736,
-      56.6063
-    ]
-  },
-  "active_area_world_m": {
-    "tl": [
-      -0.15865,
-      0.080938,
-      0.283598
-    ],
-    "tr": [
-      -0.05095,
-      0.080938,
-      0.283598
-    ],
-    "br": [
-      -0.05095,
-      0.039255,
-      0.116416
-    ],
-    "bl": [
-      -0.15865,
-      0.039255,
-      0.116416
-    ]
-  },
-  "glass_px": {
-    "tl": [
-      796.381,
-      421.385
-    ],
-    "tr": [
-      1114.652,
-      386.605
-    ],
-    "br": [
-      1191.486,
-      1122.926
-    ],
-    "bl": [
-      877.217,
-      1171.864
-    ]
-  },
-  "glass_pct": {
-    "tl": [
-      31.1086,
-      26.3366
-    ],
-    "tr": [
-      43.5411,
-      24.1628
-    ],
-    "br": [
-      46.5424,
-      70.1829
-    ],
-    "bl": [
-      34.2663,
-      73.2415
-    ]
-  },
-  "glass_world_m": {
-    "tl": [
-      -0.167401,
-      0.085488,
-      0.301722
-    ],
-    "tr": [
-      -0.032399,
-      0.085488,
-      0.301722
-    ],
-    "br": [
-      -0.032399,
-      0.01412,
-      0.015485
-    ],
-    "bl": [
-      -0.167401,
-      0.01412,
-      0.015485
-    ]
-  },
-  "look": {
-    "view_transform": "AgX",
-    "look": "AgX - Medium High Contrast",
-    "exposure": 0.0,
-    "white_balance_k": 6900.0,
-    "white_balance_tint": 0.0,
-    "denoiser": "OPENIMAGEDENOISE",
-    "denoise_passes": "RGB_ALBEDO_NORMAL",
-    "denoise_prefilter": "ACCURATE",
-    "samples": 1024,
-    "adaptive_threshold": 0.006000000052154064,
-    "seed": 0,
-    "filter_px": 1.2000000476837158,
-    "shutter": 0.5,
-    "motion_blur": true,
-    "fps": 25,
-    "vignette": 0.22,
-    "resolution": [
-      2560,
-      1600
-    ]
-  },
-  "build_sha256": {
-    "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-    "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
+  "location": [
+   -1.13163,
+   -2.42678,
+   0.96864
+  ]
+ },
+ "active_area_mm": [
+  107.7,
+  242.3
+ ],
+ "active_area_px": {
+  "tl": [
+   822.561,
+   466.918
+  ],
+  "tr": [
+   1076.617,
+   438.406
+  ],
+  "br": [
+   1140.189,
+   1045.006
+  ],
+  "bl": [
+   888.763,
+   1082.815
+  ]
+ },
+ "active_area_pct": {
+  "tl": [
+   32.1313,
+   29.1824
+  ],
+  "tr": [
+   42.0554,
+   27.4004
+  ],
+  "br": [
+   44.5386,
+   65.3129
+  ],
+  "bl": [
+   34.7173,
+   67.6759
+  ]
+ },
+ "active_area_world_m": {
+  "tl": [
+   -0.15865,
+   0.080938,
+   0.283598
+  ],
+  "tr": [
+   -0.05095,
+   0.080938,
+   0.283598
+  ],
+  "br": [
+   -0.05095,
+   0.02232,
+   0.048496
+  ],
+  "bl": [
+   -0.15865,
+   0.02232,
+   0.048496
+  ]
+ },
+ "glass_px": {
+  "tl": [
+   796.381,
+   421.385
+  ],
+  "tr": [
+   1114.652,
+   386.605
+  ],
+  "br": [
+   1188.685,
+   1096.078
+  ],
+  "bl": [
+   874.27,
+   1144.504
+  ]
+ },
+ "glass_pct": {
+  "tl": [
+   31.1086,
+   26.3366
+  ],
+  "tr": [
+   43.5411,
+   24.1628
+  ],
+  "br": [
+   46.433,
+   68.5049
+  ],
+  "bl": [
+   34.1512,
+   71.5315
+  ]
+ },
+ "glass_world_m": {
+  "tl": [
+   -0.167401,
+   0.085488,
+   0.301722
+  ],
+  "tr": [
+   -0.032399,
+   0.085488,
+   0.301722
+  ],
+  "br": [
+   -0.032399,
+   0.016741,
+   0.026
+  ],
+  "bl": [
+   -0.167401,
+   0.016741,
+   0.026
+  ]
+ },
+ "glass_visible_px": {
+  "tl": [
+   796.381,
+   421.385
+  ],
+  "tr": [
+   1114.652,
+   386.605
+  ],
+  "br": [
+   1163.981,
+   1099.883
+  ],
+  "bl": [
+   874.269,
+   1144.504
+  ]
+ },
+ "glass_visible_pct": {
+  "tl": [
+   31.1086,
+   26.3366
+  ],
+  "tr": [
+   43.5411,
+   24.1628
+  ],
+  "br": [
+   45.468,
+   68.7427
+  ],
+  "bl": [
+   34.1511,
+   71.5315
+  ]
+ },
+ "glass_visible_world_m": {
+  "tl": [
+   -0.167401,
+   0.085488,
+   0.301722
+  ],
+  "tr": [
+   -0.032399,
+   0.085488,
+   0.301722
+  ],
+  "br": [
+   -0.043197,
+   0.016743,
+   0.026
+  ],
+  "bl": [
+   -0.167401,
+   0.016743,
+   0.026
+  ]
+ },
+ "glass_visible_face_mm": {
+  "v": [
+   11.34,
+   295.5
+  ],
+  "u": [
+   -236.4,
+   -112.2,
+   -101.4
+  ],
+  "z_bottom": 26.0,
+  "under_active_along_face": 23.18,
+  "over_active_along_face": 18.69
+ },
+ "look": {
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.0,
+  "white_balance_k": 6900.0,
+  "white_balance_tint": 0.0,
+  "denoiser": "OPENIMAGEDENOISE",
+  "denoise_passes": "RGB_ALBEDO_NORMAL",
+  "denoise_prefilter": "ACCURATE",
+  "samples": 1024,
+  "adaptive_threshold": 0.006000000052154064,
+  "seed": 0,
+  "filter_px": 1.2000000476837158,
+  "shutter": 0.5,
+  "motion_blur": true,
+  "fps": 25,
+  "vignette": 0.22,
+  "resolution": [
+   2560,
+   1600
+  ]
+ },
+ "build_sha256": {
+  "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+  "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+  "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+  "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+  "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+  "frozen_set": "d111"
+ },
+ "mask": "masks/torre-active.png",
+ "plates": {
+  "torre-pietra-chiuso": {
+   "state": "chiuso",
+   "parts": {
+    "lid": true,
+    "cap": true,
+    "basket": false,
+    "lift": false
+   },
+   "plate": "torre-pietra-chiuso.png",
+   "display_plate": "torre-pietra-chiuso-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
+    }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
     "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
     "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-    "frozen_set": "seated"
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "steam_cap_px": [
+    1439.511,
+    444.316
+   ],
+   "steam_cap_pct": [
+    56.2309,
+    27.7697
+   ],
+   "steam_cap_world_m": [
+    0.069,
+    0.0,
+    0.2869
+   ]
   },
-  "mask": "masks/torre-active.png",
-  "plates": {
-    "torre-pietra-chiuso": {
-      "state": "chiuso",
-      "parts": {
-        "lid": true,
-        "cap": true,
-        "basket": false,
-        "lift": false
-      },
-      "plate": "torre-pietra-chiuso.png",
-      "display_plate": "torre-pietra-chiuso-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "steam_cap_px": [
-        1439.511,
-        444.316
-      ],
-      "steam_cap_pct": [
-        56.2309,
-        27.7697
-      ],
-      "steam_cap_world_m": [
-        0.069,
-        0.0,
-        0.2869
-      ]
-    },
-    "torre-pietra-chiuso-senza-tappo": {
-      "state": "chiuso-senza-tappo",
-      "parts": {
-        "lid": true,
-        "cap": false,
-        "basket": false,
-        "lift": false
-      },
-      "plate": "torre-pietra-chiuso-senza-tappo.png",
-      "display_plate": "torre-pietra-chiuso-senza-tappo-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "opening_px": [
-        1439.613,
-        429.199
-      ],
-      "opening_pct": [
-        56.2349,
-        26.8249
-      ],
-      "opening_world_m": [
-        0.069,
-        0.0,
-        0.293
-      ]
-    },
-    "torre-pietra-aperto": {
-      "state": "aperto",
-      "parts": {
-        "lid": false,
-        "cap": false,
-        "basket": false,
-        "lift": false
-      },
-      "plate": "torre-pietra-aperto.png",
-      "display_plate": "torre-pietra-aperto-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "mouth_px": {
-        "centre": [
-          1439.188,
-          504.249
-        ],
-        "semi_axes": [
-          229.13,
-          57.85
-        ],
-        "angle_deg": 0.331
-      },
-      "mouth_pct": {
-        "centre": [
-          56.2183,
-          31.5156
-        ],
-        "semi_axes": [
-          8.9504,
-          3.6156
-        ]
-      }
-    },
-    "torre-pietra-aperto-cestello": {
-      "state": "aperto-cestello",
-      "parts": {
-        "lid": false,
-        "cap": false,
-        "basket": true,
-        "lift": false
-      },
-      "plate": "torre-pietra-aperto-cestello.png",
-      "display_plate": "torre-pietra-aperto-cestello-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "mouth_px": {
-        "centre": [
-          1439.188,
-          504.249
-        ],
-        "semi_axes": [
-          229.13,
-          57.85
-        ],
-        "angle_deg": 0.331
-      },
-      "mouth_pct": {
-        "centre": [
-          56.2183,
-          31.5156
-        ],
-        "semi_axes": [
-          8.9504,
-          3.6156
-        ]
-      }
-    },
-    "torre-pietra-sollevato": {
-      "state": "sollevato",
-      "parts": {
-        "lid": false,
-        "cap": false,
-        "basket": false,
-        "lift": false,
-        "vessel": "removed"
-      },
-      "plate": "torre-pietra-sollevato.png",
-      "display_plate": "torre-pietra-sollevato-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "700ba03aab8f62b7dc899da953d856dc01e47eceb973e326979ac8ebabeb56af",
-        "kit_jug.py": "1d2f14d1cb5dd0d3d8fffdc664844d522d0de37da7ef01027c22d18a0a3afd88",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seat2"
-      },
-      "seat_px": [
-        1436.011,
-        962.435
-      ],
-      "seat_pct": [
-        56.0942,
-        60.1522
-      ],
-      "seat_world_m": [
-        0.069,
-        0.0,
-        0.073
-      ],
-      "vessel": "removed"
-    },
-    "torre-pietra-aperto-caldo": {
-      "state": "aperto-caldo",
-      "parts": {
-        "lid": false,
-        "cap": false,
-        "basket": false,
-        "lift": false,
-        "hot": true
-      },
-      "plate": "torre-pietra-aperto-caldo.png",
-      "display_plate": "torre-pietra-aperto-caldo-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "mouth_px": {
-        "centre": [
-          1439.188,
-          504.249
-        ],
-        "semi_axes": [
-          229.13,
-          57.85
-        ],
-        "angle_deg": 0.331
-      },
-      "mouth_pct": {
-        "centre": [
-          56.2183,
-          31.5156
-        ],
-        "semi_axes": [
-          8.9504,
-          3.6156
-        ]
-      },
-      "caldo": {
-        "method": "condensate and fog on the inner wall, the rim and the basket (caldo.py over stage_torre, the build unchanged); test 2 variant c, chosen against reference (a)",
-        "options": {
-          "samples": 1024,
-          "caldo_small": 0.25,
-          "caldo_fog": 0.8,
-          "caldo_grad": 0.15,
-          "caldo_fog_grad": 0.15,
-          "caldo_rim": 0.19,
-          "caldo_rim_dmax": 0.9,
-          "caldo_rim_angle": 45,
-          "caldo_seal": 0.7,
-          "caldo_wet_rough": 0.6,
-          "caldo_coat_rough": 0.0,
-          "caldo_drop_rough": 0.04,
-          "caldo_fog_trans": 0.8,
-          "caldo_fog_rough": 0.3,
-          "caldo_fog_base": 0.85,
-          "caldo_patch": 0.6,
-          "caldo_big": 2,
-          "caldo_big_dmin": 2.5,
-          "caldo_big_dmax": 4.5
-        },
-        "caldo_py_sha256": "0ca2932eb0082beb44298f15a62b3b4bf66c420026001140ef9d2e13fbcc3bfe",
-        "stage_caldo_py_sha256": "b244c2a8765b1e1c2c4fd8315fae92cc66548b226258eccfa3a2302ef5fe2f1a",
-        "drops": "wall: 133 merged, 56 tracks, 1144 medium, 2141 small; rim 149; seal band 106"
-      },
-      "cold_plate": "torre-pietra-aperto.png"
-    },
-    "torre-pietra-aperto-cestello-caldo": {
-      "state": "aperto-cestello-caldo",
-      "parts": {
-        "lid": false,
-        "cap": false,
-        "basket": true,
-        "lift": false,
-        "hot": true
-      },
-      "plate": "torre-pietra-aperto-cestello-caldo.png",
-      "display_plate": "torre-pietra-aperto-cestello-caldo-display.png",
-      "corner_check": {
-        "max_abs_px_diff": 0.1569,
-        "mean_abs_diff": 0.00086,
-        "side_offset_px": {
-          "top": 0.002,
-          "right": -0.0005,
-          "bottom": 0.0023,
-          "left": -0.0005
-        }
-      },
-      "content": "empty",
-      "strip": "off",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "mouth_px": {
-        "centre": [
-          1439.188,
-          504.249
-        ],
-        "semi_axes": [
-          229.13,
-          57.85
-        ],
-        "angle_deg": 0.331
-      },
-      "mouth_pct": {
-        "centre": [
-          56.2183,
-          31.5156
-        ],
-        "semi_axes": [
-          8.9504,
-          3.6156
-        ]
-      },
-      "caldo": {
-        "method": "condensate and fog on the inner wall, the rim and the basket (caldo.py over stage_torre, the build unchanged); test 2 variant c, chosen against reference (a)",
-        "options": {
-          "samples": 1024,
-          "caldo_small": 0.25,
-          "caldo_fog": 0.8,
-          "caldo_grad": 0.15,
-          "caldo_fog_grad": 0.15,
-          "caldo_rim": 0.19,
-          "caldo_rim_dmax": 0.9,
-          "caldo_rim_angle": 45,
-          "caldo_seal": 0.7,
-          "caldo_wet_rough": 0.6,
-          "caldo_coat_rough": 0.0,
-          "caldo_drop_rough": 0.04,
-          "caldo_fog_trans": 0.8,
-          "caldo_fog_rough": 0.3,
-          "caldo_fog_base": 0.85,
-          "caldo_patch": 0.6,
-          "caldo_big": 2,
-          "caldo_big_dmin": 2.5,
-          "caldo_big_dmax": 4.5
-        },
-        "caldo_py_sha256": "0ca2932eb0082beb44298f15a62b3b4bf66c420026001140ef9d2e13fbcc3bfe",
-        "stage_caldo_py_sha256": "b244c2a8765b1e1c2c4fd8315fae92cc66548b226258eccfa3a2302ef5fe2f1a",
-        "drops": "wall: 133 merged, 56 tracks, 1144 medium, 2141 small; rim 149; seal band 106; basket 3265"
-      },
-      "cold_plate": "torre-pietra-aperto-cestello.png"
+  "torre-pietra-chiuso-senza-tappo": {
+   "state": "chiuso-senza-tappo",
+   "parts": {
+    "lid": true,
+    "cap": false,
+    "basket": false,
+    "lift": false
+   },
+   "plate": "torre-pietra-chiuso-senza-tappo.png",
+   "display_plate": "torre-pietra-chiuso-senza-tappo-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
     }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "opening_px": [
+    1439.613,
+    429.199
+   ],
+   "opening_pct": [
+    56.2349,
+    26.8249
+   ],
+   "opening_world_m": [
+    0.069,
+    0.0,
+    0.293
+   ]
   },
-  "strip": {
-    "composite": "add the PNG of the state to the plate of the same vessel position, display values (sRGB 8-bit), clipped at 255: AgX(plate + line) - AgX(plate), kept where the line's light reaches",
-    "plates": {
-      "seated": [
-        "chiuso",
-        "chiuso-senza-tappo",
-        "aperto",
-        "aperto-cestello"
-      ],
-      "lifted": [
-        "sollevato"
-      ]
-    },
-    "looks": {
-      "warm": {
-        "core": [
-          1.0,
-          0.68,
-          0.25
-        ],
-        "halo": [
-          1.0,
-          0.5,
-          0.1
-        ],
-        "core_k": 4.5,
-        "up": [
-          6.0,
-          1.15
-        ],
-        "down": [
-          3.2,
-          1.05
-        ]
-      },
-      "done": {
-        "core": [
-          0.3,
-          1.0,
-          0.34
-        ],
-        "halo": [
-          0.12,
-          1.0,
-          0.22
-        ],
-        "core_k": 2.4,
-        "up": [
-          3.25,
-          1.15
-        ],
-        "down": [
-          1.95,
-          1.05
-        ]
-      },
-      "idle": {
-        "core": [
-          1.0,
-          0.68,
-          0.25
-        ],
-        "halo": [
-          1.0,
-          0.5,
-          0.1
-        ],
-        "core_k": 1.0,
-        "up": [
-          1.5,
-          1.15
-        ],
-        "down": [
-          0.93,
-          1.05
-        ]
-      }
-    },
-    "build_sha256": {
-      "seated": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      },
-      "lifted": {
-        "torre.py": "700ba03aab8f62b7dc899da953d856dc01e47eceb973e326979ac8ebabeb56af",
-        "kit_jug.py": "1d2f14d1cb5dd0d3d8fffdc664844d522d0de37da7ef01027c22d18a0a3afd88",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seat2"
-      }
-    },
-    "checks": {
-      "seated-idle": {
-        "mean": 0.023,
-        "p99": 1.0,
-        "max": 5
-      },
-      "seated-work": {
-        "mean": 0.012,
-        "p99": 1.0,
-        "max": 4
-      },
-      "seated-done": {
-        "mean": 0.015,
-        "p99": 1.0,
-        "max": 3
-      },
-      "lifted-idle": {
-        "mean": 0.021,
-        "p99": 1.0,
-        "max": 5
-      },
-      "lifted-work": {
-        "mean": 0.011,
-        "p99": 1.0,
-        "max": 3
-      },
-      "lifted-done": {
-        "mean": 0.014,
-        "p99": 1.0,
-        "max": 5
-      }
-    },
-    "seated": {
-      "idle": "light/striscia-seated-idle.png",
-      "work": "light/striscia-seated-work.png",
-      "done": "light/striscia-seated-done.png",
-      "light_only_exr": "light/torre-strip-seated-warm.exr",
-      "build_sha256": {
-        "torre.py": "41f1742c155208278dc8f75e9c31fe70ce70147390f83abd9a67d9ac2517d429",
-        "kit_jug.py": "97e8c10c106912c75e8e9a313c5cf014da7926c027536a2004ef59718c10b492",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seated"
-      }
-    },
-    "lifted": {
-      "idle": "light/striscia-lifted-idle.png",
-      "work": "light/striscia-lifted-work.png",
-      "done": "light/striscia-lifted-done.png",
-      "light_only_exr": "light/torre-strip-lifted-warm.exr",
-      "build_sha256": {
-        "torre.py": "700ba03aab8f62b7dc899da953d856dc01e47eceb973e326979ac8ebabeb56af",
-        "kit_jug.py": "1d2f14d1cb5dd0d3d8fffdc664844d522d0de37da7ef01027c22d18a0a3afd88",
-        "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
-        "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
-        "frozen_set": "seat2"
-      }
+  "torre-pietra-aperto": {
+   "state": "aperto",
+   "parts": {
+    "lid": false,
+    "cap": false,
+    "basket": false,
+    "lift": false
+   },
+   "plate": "torre-pietra-aperto.png",
+   "display_plate": "torre-pietra-aperto-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
     }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "mouth_px": {
+    "centre": [
+     1439.188,
+     504.249
+    ],
+    "semi_axes": [
+     229.13,
+     57.85
+    ],
+    "angle_deg": 0.331
+   },
+   "mouth_pct": {
+    "centre": [
+     56.2183,
+     31.5156
+    ],
+    "semi_axes": [
+     8.9504,
+     3.6156
+    ]
+   }
+  },
+  "torre-pietra-aperto-cestello": {
+   "state": "aperto-cestello",
+   "parts": {
+    "lid": false,
+    "cap": false,
+    "basket": true,
+    "lift": false
+   },
+   "plate": "torre-pietra-aperto-cestello.png",
+   "display_plate": "torre-pietra-aperto-cestello-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
+    }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "mouth_px": {
+    "centre": [
+     1439.188,
+     504.249
+    ],
+    "semi_axes": [
+     229.13,
+     57.85
+    ],
+    "angle_deg": 0.331
+   },
+   "mouth_pct": {
+    "centre": [
+     56.2183,
+     31.5156
+    ],
+    "semi_axes": [
+     8.9504,
+     3.6156
+    ]
+   }
+  },
+  "torre-pietra-sollevato": {
+   "state": "sollevato",
+   "parts": {
+    "lid": false,
+    "cap": false,
+    "basket": false,
+    "lift": false,
+    "vessel": "removed"
+   },
+   "plate": "torre-pietra-sollevato.png",
+   "display_plate": "torre-pietra-sollevato-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
+    }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "seat_px": [
+    1436.011,
+    962.435
+   ],
+   "seat_pct": [
+    56.0942,
+    60.1522
+   ],
+   "seat_world_m": [
+    0.069,
+    0.0,
+    0.073
+   ],
+   "vessel": "removed"
+  },
+  "torre-pietra-aperto-caldo": {
+   "state": "aperto-caldo",
+   "parts": {
+    "lid": false,
+    "cap": false,
+    "basket": false,
+    "lift": false,
+    "hot": true
+   },
+   "plate": "torre-pietra-aperto-caldo.png",
+   "display_plate": "torre-pietra-aperto-caldo-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
+    }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "mouth_px": {
+    "centre": [
+     1439.188,
+     504.249
+    ],
+    "semi_axes": [
+     229.13,
+     57.85
+    ],
+    "angle_deg": 0.331
+   },
+   "mouth_pct": {
+    "centre": [
+     56.2183,
+     31.5156
+    ],
+    "semi_axes": [
+     8.9504,
+     3.6156
+    ]
+   }
+  },
+  "torre-pietra-aperto-cestello-caldo": {
+   "state": "aperto-cestello-caldo",
+   "parts": {
+    "lid": false,
+    "cap": false,
+    "basket": true,
+    "lift": false,
+    "hot": true
+   },
+   "plate": "torre-pietra-aperto-cestello-caldo.png",
+   "display_plate": "torre-pietra-aperto-cestello-caldo-display.png",
+   "corner_check": {
+    "max_abs_px_diff": 0.1569,
+    "mean_abs_diff": 0.00075,
+    "side_offset_px": {
+     "top": 0.002,
+     "right": -0.001,
+     "bottom": 0.0007,
+     "left": -0.0002
+    }
+   },
+   "content": "empty",
+   "strip": "off",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "mouth_px": {
+    "centre": [
+     1439.188,
+     504.249
+    ],
+    "semi_axes": [
+     229.13,
+     57.85
+    ],
+    "angle_deg": 0.331
+   },
+   "mouth_pct": {
+    "centre": [
+     56.2183,
+     31.5156
+    ],
+    "semi_axes": [
+     8.9504,
+     3.6156
+    ]
+   }
   }
+ },
+ "strip": {
+  "composite": "add the PNG of the state to the plate of the same vessel position, display values (sRGB 8-bit), clipped at 255: AgX(plate + line) - AgX(plate), kept where the line's light reaches",
+  "plates": {
+   "seated": [
+    "chiuso",
+    "chiuso-senza-tappo",
+    "aperto",
+    "aperto-cestello"
+   ],
+   "lifted": [
+    "sollevato"
+   ]
+  },
+  "looks": {
+   "warm": {
+    "core": [
+     1.0,
+     0.68,
+     0.25
+    ],
+    "halo": [
+     1.0,
+     0.5,
+     0.1
+    ],
+    "core_k": 4.5,
+    "up": [
+     6.0,
+     1.15
+    ],
+    "down": [
+     3.2,
+     1.05
+    ]
+   },
+   "done": {
+    "core": [
+     0.3,
+     1.0,
+     0.34
+    ],
+    "halo": [
+     0.12,
+     1.0,
+     0.22
+    ],
+    "core_k": 2.4,
+    "up": [
+     3.25,
+     1.15
+    ],
+    "down": [
+     1.95,
+     1.05
+    ]
+   },
+   "idle": {
+    "core": [
+     1.0,
+     0.68,
+     0.25
+    ],
+    "halo": [
+     1.0,
+     0.5,
+     0.1
+    ],
+    "core_k": 1.0,
+    "up": [
+     1.5,
+     1.15
+    ],
+    "down": [
+     0.93,
+     1.05
+    ]
+   }
+  },
+  "build_sha256": {
+   "seated": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   },
+   "lifted": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   }
+  },
+  "checks": {
+   "seated-idle": {
+    "mean": 0.025,
+    "p99": 1.0,
+    "max": 6
+   },
+   "seated-work": {
+    "mean": 0.012,
+    "p99": 1.0,
+    "max": 4
+   },
+   "seated-done": {
+    "mean": 0.015,
+    "p99": 1.0,
+    "max": 4
+   },
+   "lifted-idle": {
+    "mean": 0.023,
+    "p99": 1.0,
+    "max": 5
+   },
+   "lifted-work": {
+    "mean": 0.011,
+    "p99": 1.0,
+    "max": 4
+   },
+   "lifted-done": {
+    "mean": 0.014,
+    "p99": 1.0,
+    "max": 7
+   }
+  },
+  "seated": {
+   "idle": "light/striscia-seated-idle.png",
+   "work": "light/striscia-seated-work.png",
+   "done": "light/striscia-seated-done.png",
+   "light_only_exr": "light/torre-strip-seated-warm.exr",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   }
+  },
+  "lifted": {
+   "idle": "light/striscia-lifted-idle.png",
+   "work": "light/striscia-lifted-work.png",
+   "done": "light/striscia-lifted-done.png",
+   "light_only_exr": "light/torre-strip-lifted-warm.exr",
+   "build_sha256": {
+    "torre.py": "50fa25924f96a0c2b77f89adf028b1975b354a2cb4326d9b9edd2bc721172a2b",
+    "kit_jug.py": "df429334bcc4e9fe3fa4f78dd192ac6b8c6b3bc3ca230c94a49d66c58be57d6c",
+    "stage_torre.py": "f93704629650eb10963bad6306241c67f741f0b27177ba70e11e1cab51e8ae44",
+    "studio2.py": "a7bcc6aecc996817e5a5707748259a3854b6dc6d303e42b3bb870851e3faac21",
+    "kit_parts.py": "feb2eaef05b51298eea7975a02832d0475aaf295d9517916809f6eaa8674e50a",
+    "frozen_set": "d111"
+   }
+  }
+ },
+ "fps": 25,
+ "inserts": [
+  {
+   "gesture": "tappo-via",
+   "file": "inserts/tappo-via-1.mp4",
+   "from": "chiuso",
+   "to": "chiuso-senza-tappo",
+   "duration_s": 1.0,
+   "camera": "wide"
+  },
+  {
+   "gesture": "tappo-giu",
+   "file": "inserts/tappo-giu-2.mp4",
+   "from": "chiuso-senza-tappo",
+   "to": "chiuso",
+   "duration_s": 1.04,
+   "camera": "wide"
+  }
+ ]
 }
