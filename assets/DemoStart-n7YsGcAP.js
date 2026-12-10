@@ -1,0 +1,1 @@
+import{Fr as e,Ir as t,Rr as n,b as r,v as i,y as a,zr as o}from"./index-CuStZZ7l.js";var s=o(n(),1);function c(){let n=e(),{caso:o}=t();return(0,s.useEffect)(()=>{o===void 0?i(n):r(o)?a(n,r(o).id):n(`/`,{replace:!0})},[n,o]),null}export{c as default};
