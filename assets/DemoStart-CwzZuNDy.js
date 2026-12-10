@@ -1,0 +1,1 @@
+import{Ar as e,Dr as t,Or as n,d as r,f as i,jr as a,p as o}from"./index-BucQJJL_.js";var s=a(e(),1);function c(){let e=t(),{caso:a}=n();return(0,s.useEffect)(()=>{a===void 0?r(e):o(a)?i(e,o(a).id):e(`/`,{replace:!0})},[e,a]),null}export{c as default};
