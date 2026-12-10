@@ -1,0 +1,1 @@
+import{Ar as e,Dr as t,Er as n,d as r,f as i,kr as a,u as o}from"./index-BK0iy7_n.js";var s=e(a(),1);function c(){let e=n(),{caso:a}=t();return(0,s.useEffect)(()=>{a===void 0?o(e):i(a)?r(e,i(a).id):e(`/`,{replace:!0})},[e,a]),null}export{c as default};
