@@ -87,9 +87,9 @@
     "landing-risotto-2": {
       "file": "landing-risotto-2.png",
       "recipe": "Risotto alla zucca e rosmarino",
-      "screen": "Fase 3 di 6, Zucca, 2 porzioni: rosolatura a 120 °C, velocità 1 antioraria, 3:24 alla fine della fase; fondo a 100 °C, la traccia sale verso 120 °C (olio 9 g, zucca 196 g). Tempo reale, NUTRÉ AI sincronizzata",
+      "screen": "Fase 3 di 6, Zucca, 2 porzioni: rosolatura a 120 °C, velocità 1 antioraria, 3:24 alla fine della fase; fondo a 100 °C, la traccia sale verso 120 °C (olio 8 g, zucca 193 g, come letti dalla base). Schermo dell'11 dicembre: titolo, cifra, Temperatura e Velocità in righe, poi testo, traccia ed elenco delle fasi. Tempo reale, NUTRÉ AI sincronizzata",
       "clock": "19:29",
-      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto 1 min 33 s di tempo reale: 19:29:33."
+      "clock_source": "Orologio della storia (src/lib/clock.ts): martedì 8 dicembre 2026, dalle 19:28 all'apertura della pagina. Allo scatto circa 1 min 35 s di tempo reale: 19:29."
     }
   }
 }
