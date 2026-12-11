@@ -807,6 +807,8 @@
    "to": "aperto",
    "duration_s": 3.76,
    "camera": "wide",
+   "sound": "sounds/recipiente-giu.m4a",
+   "sound_at_s": 3.07,
    "strip": {
     "work": "inserts/recipiente-giu-6-strip-work.mp4",
     "idle": "inserts/recipiente-giu-6-strip-idle.mp4",
@@ -856,6 +858,34 @@
    "sound": "sounds/coperchio-giu.m4a",
    "sound_at_s": 0.91,
    "steam": "inserts/coperchio-giu-10-steam.mp4"
+  },
+  {
+   "gesture": "recipiente-su",
+   "file": "inserts/recipiente-su-11.mp4",
+   "from": "chiuso",
+   "to": "sollevato",
+   "duration_s": 3.44,
+   "camera": "wide",
+   "strip": {
+    "work": "inserts/recipiente-su-11-strip-work.mp4",
+    "idle": "inserts/recipiente-su-11-strip-idle.mp4",
+    "done": "inserts/recipiente-su-11-strip-done.mp4"
+   }
+  },
+  {
+   "gesture": "recipiente-giu",
+   "file": "inserts/recipiente-giu-12.mp4",
+   "from": "sollevato",
+   "to": "chiuso",
+   "duration_s": 3.76,
+   "camera": "wide",
+   "sound": "sounds/recipiente-giu.m4a",
+   "sound_at_s": 3.07,
+   "strip": {
+    "work": "inserts/recipiente-giu-12-strip-work.mp4",
+    "idle": "inserts/recipiente-giu-12-strip-idle.mp4",
+    "done": "inserts/recipiente-giu-12-strip-done.mp4"
+   }
   }
  ]
 }
