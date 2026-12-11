@@ -1,0 +1,1 @@
+import{Gr as e,Hr as t,Kr as n,Ur as r,d as i,f as a,u as o}from"./index-Bm1WiLnH.js";var s=n(e(),1);function c(){let e=t(),{caso:n}=r();return(0,s.useEffect)(()=>{n===void 0?o(e,`landing`):a(n)?i(e,a(n).id):e(`/`,{replace:!0})},[e,n]),null}export{c as default};
