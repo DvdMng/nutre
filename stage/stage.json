@@ -832,6 +832,30 @@
    "camera": "wide",
    "sound": "sounds/coperchio-giu.m4a",
    "sound_at_s": 0.91
+  },
+  {
+   "gesture": "coperchio-via",
+   "file": "inserts/coperchio-via-9.mp4",
+   "from": "chiuso",
+   "to": "aperto",
+   "duration_s": 1.24,
+   "camera": "wide",
+   "hot": true,
+   "sound": "sounds/coperchio-via.m4a",
+   "sound_at_s": 0.14,
+   "steam": "inserts/coperchio-via-9-steam.mp4"
+  },
+  {
+   "gesture": "coperchio-giu",
+   "file": "inserts/coperchio-giu-10.mp4",
+   "from": "aperto",
+   "to": "chiuso",
+   "duration_s": 1.56,
+   "camera": "wide",
+   "hot": true,
+   "sound": "sounds/coperchio-giu.m4a",
+   "sound_at_s": 0.91,
+   "steam": "inserts/coperchio-giu-10-steam.mp4"
   }
  ]
 }
