@@ -812,6 +812,26 @@
     "idle": "inserts/recipiente-giu-6-strip-idle.mp4",
     "done": "inserts/recipiente-giu-6-strip-done.mp4"
    }
+  },
+  {
+   "gesture": "coperchio-via",
+   "file": "inserts/coperchio-via-7.mp4",
+   "from": "chiuso-senza-tappo",
+   "to": "aperto",
+   "duration_s": 1.24,
+   "camera": "wide",
+   "sound": "sounds/coperchio-via.m4a",
+   "sound_at_s": 0.14
+  },
+  {
+   "gesture": "coperchio-giu",
+   "file": "inserts/coperchio-giu-8.mp4",
+   "from": "aperto",
+   "to": "chiuso-senza-tappo",
+   "duration_s": 1.56,
+   "camera": "wide",
+   "sound": "sounds/coperchio-giu.m4a",
+   "sound_at_s": 0.91
   }
  ]
 }
