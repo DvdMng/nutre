@@ -942,6 +942,26 @@
    "sound": "sounds/cestello-dentro.m4a",
    "sound_at_s": 0.866,
    "steam": "inserts/cestello-dentro-16-steam.mp4"
+  },
+  {
+   "gesture": "cestello-fuori",
+   "file": "inserts/cestello-fuori-17.mp4",
+   "from": "aperto-cestello",
+   "to": "aperto",
+   "duration_s": 1.16,
+   "camera": "wide",
+   "sound": "sounds/cestello-fuori.m4a",
+   "sound_at_s": 0.0
+  },
+  {
+   "gesture": "cestello-dentro",
+   "file": "inserts/cestello-dentro-18.mp4",
+   "from": "aperto",
+   "to": "aperto-cestello",
+   "duration_s": 1.2,
+   "camera": "wide",
+   "sound": "sounds/cestello-dentro.m4a",
+   "sound_at_s": 0.866
   }
  ]
 }
