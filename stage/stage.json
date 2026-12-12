@@ -886,6 +886,38 @@
     "idle": "inserts/recipiente-giu-12-strip-idle.mp4",
     "done": "inserts/recipiente-giu-12-strip-done.mp4"
    }
+  },
+  {
+   "gesture": "recipiente-su",
+   "file": "inserts/recipiente-su-13.mp4",
+   "from": "aperto",
+   "to": "sollevato",
+   "duration_s": 3.44,
+   "camera": "wide",
+   "hot": true,
+   "steam": "inserts/recipiente-su-13-steam.mp4",
+   "strip": {
+    "work": "inserts/recipiente-su-13-strip-work.mp4",
+    "idle": "inserts/recipiente-su-13-strip-idle.mp4",
+    "done": "inserts/recipiente-su-13-strip-done.mp4"
+   }
+  },
+  {
+   "gesture": "recipiente-giu",
+   "file": "inserts/recipiente-giu-14.mp4",
+   "from": "sollevato",
+   "to": "aperto",
+   "duration_s": 3.76,
+   "camera": "wide",
+   "hot": true,
+   "sound": "sounds/recipiente-giu.m4a",
+   "sound_at_s": 3.07,
+   "steam": "inserts/recipiente-giu-14-steam.mp4",
+   "strip": {
+    "work": "inserts/recipiente-giu-14-strip-work.mp4",
+    "idle": "inserts/recipiente-giu-14-strip-idle.mp4",
+    "done": "inserts/recipiente-giu-14-strip-done.mp4"
+   }
   }
  ]
 }
